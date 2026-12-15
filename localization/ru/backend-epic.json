@@ -1,0 +1,296 @@
+{
+  "backend.epic.cancelled": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Загрузка остановлена"
+    }
+  },
+  "backend.epic.choose_existing_folder": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Выберите существующую папку установки для возобновления загрузки"
+    }
+  },
+  "backend.epic.content_http": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Сервер контента отклонил запрос"
+    }
+  },
+  "backend.epic.download_in_progress": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Загрузка из Epic уже выполняется"
+    }
+  },
+  "backend.epic.forbidden": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Epic Games отказала в доступе. Проверьте свой аккаунт на сайте Epic Games."
+    }
+  },
+  "backend.epic.game_not_owned": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Этой игры нет в вашей библиотеке Epic"
+    }
+  },
+  "backend.epic.http": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Epic Games не может обработать этот запрос (HTTP %@)."
+    }
+  },
+  "backend.epic.integrity": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось проверить целостность файлов игры"
+    }
+  },
+  "backend.epic.invalid_code": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Код Epic Games недействителен или просрочен. Откройте страницу входа снова."
+    }
+  },
+  "backend.epic.invalid_response": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Epic Games вернула неожиданный ответ."
+    }
+  },
+  "backend.epic.launch.directoryMissing": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось найти папку установки игры."
+    }
+  },
+  "backend.epic.launch.directoryUnreadable": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось прочитать папку установки игры."
+    }
+  },
+  "backend.epic.launch.executableMissing": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Epic не указала файл для запуска."
+    }
+  },
+  "backend.epic.launch.fileMissing": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось найти файл или папку для запуска. Проверьте файлы игры."
+    }
+  },
+  "backend.epic.launch.incompleteEscape": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Аргументы Epic заканчиваются незавершённой управляющей последовательностью."
+    }
+  },
+  "backend.epic.launch.incompleteInstallation": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Установка не завершена. Загрузите или проверьте игру перед запуском."
+    }
+  },
+  "backend.epic.launch.invalidApplication": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Приложение игры для macOS недействительно. Проверьте файлы."
+    }
+  },
+  "backend.epic.launch.invalidArguments": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Аргументы запуска, предоставленные Epic, недействительны."
+    }
+  },
+  "backend.epic.launch.invalidPath": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Epic предоставила абсолютный или недопустимый путь запуска."
+    }
+  },
+  "backend.epic.launch.invalidUtf8Path": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Путь установки игры не является допустимым текстом UTF-8."
+    }
+  },
+  "backend.epic.launch.invalidWorkingDirectory": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Рабочая папка игры недействительна. Проверьте файлы."
+    }
+  },
+  "backend.epic.launch.linkOutsideGame": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Ссылка игры указывает за пределы папки установки."
+    }
+  },
+  "backend.epic.launch.noCompatibleConfiguration": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Epic не предоставляет конфигурацию запуска, совместимую с этой установкой."
+    }
+  },
+  "backend.epic.launch.notExecutable": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Файл запуска, предоставленный Epic, не является исполняемым."
+    }
+  },
+  "backend.epic.launch.pathOutsideGame": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Путь запуска указывает за пределы папки игры."
+    }
+  },
+  "backend.epic.launch.platformUnavailable": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Epic не предоставляет эту игру для установленной платформы."
+    }
+  },
+  "backend.epic.launch.unclosedQuotes": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Аргументы Epic содержат незакрытые кавычки."
+    }
+  },
+  "backend.epic.launch.windowsExecutable": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Файл запуска, предоставленный Epic, является программой Windows."
+    }
+  },
+  "backend.epic.network": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось подключиться к Epic Games. Повторите попытку после восстановления подключения."
+    }
+  },
+  "backend.epic.rate_limited": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Epic Games получает слишком много запросов. Повторите попытку через несколько минут."
+    }
+  },
+  "backend.epic.storage": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось записать файлы игры"
+    }
+  },
+  "backend.epic.unauthorized": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Срок действия сеанса Epic Games истёк. Войдите снова."
+    }
+  },
+  "backend.epic.unsafe_path": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Небезопасный путь к файлу в манифесте игры"
+    }
+  },
+  "backend.epic.unsupported_content": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Этот формат контента Epic не поддерживается"
+    }
+  },
+  "backend.epic.friends.network": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Подключение к списку друзей Epic прервано."
+    }
+  },
+  "backend.epic.friends.protocol": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось синхронизировать список друзей Epic. Повторите попытку."
+    }
+  },
+  "backend.epic.friends.forbidden": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Epic отказала в доступе к списку друзей или их статусам. Ваша библиотека по-прежнему доступна."
+    }
+  },
+  "backend.epic.friends.presenceForbidden": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Epic предоставила список друзей, но отказала в доступе к их начальным статусам. Некоторые статусы могут быть недоступны."
+    }
+  },
+  "backend.epic.achievements_unavailable": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Достижения Epic недоступны. Повторите попытку."
+    }
+  },
+  "backend.epic.cloud.invalidSession": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Подключите аккаунт Epic повторно, прежде чем продолжить облачную синхронизацию."
+    }
+  },
+  "backend.epic.cloud.invalidDecision": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Сохранения изменились. Проверьте текущий конфликт облачных сохранений перед выбором копии."
+    }
+  },
+  "backend.epic.cloud.session": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось подтвердить сеанс игры Epic. Подключите аккаунт Epic повторно и повторите попытку."
+    }
+  },
+  "backend.epic.cloud.busy": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Игра Epic или облачная синхронизация уже активна."
+    }
+  },
+  "backend.epic.cloud.cancelled": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Синхронизация Epic Cloud отменена."
+    }
+  },
+  "backend.epic.cloud.recovery": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Obelisk проверяет, запущена ли ещё игра Epic. Не изменяйте установленные файлы."
+    }
+  },
+  "backend.epic.cloud.storage": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Obelisk не удалось безопасно прочитать или архивировать сохранения игры. Проверьте свободное место на диске и доступ к папкам, затем повторите попытку."
+    }
+  },
+  "backend.epic.cloud.failed": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось выполнить синхронизацию Epic Cloud. Неотправленные сохранения оставлены для повторной попытки."
+    }
+  },
+  "backend.epic.cloud.unsupported": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Эта игра не предоставляет подходящих настроек сохранений Epic Cloud для macOS."
+    }
+  },
+  "backend.epic.cloud_conflict": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Сохранения на этом Mac и в Epic Cloud изменились. Выберите, какую копию оставить."
+    }
+  }
+}
