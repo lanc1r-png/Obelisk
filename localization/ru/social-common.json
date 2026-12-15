@@ -1,0 +1,614 @@
+{
+  "ui.chat.a11y.mine": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Вы: %@"
+    }
+  },
+  "ui.chat.a11y.theirs": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "%1$@: %2$@"
+    }
+  },
+  "ui.chat.back": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Назад к друзьям"
+    }
+  },
+  "ui.chat.composer": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Написать %@"
+    }
+  },
+  "ui.chat.conversation": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Переписка с %@"
+    }
+  },
+  "ui.chat.dismissError": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Закрыть"
+    }
+  },
+  "ui.chat.empty": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Переписки с %@ пока нет."
+    }
+  },
+  "ui.chat.invite.received": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "%1$@ приглашает вас сыграть в %2$@"
+    }
+  },
+  "ui.chat.invite.receivedUnknown": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "%@ приглашает вас сыграть"
+    }
+  },
+  "ui.chat.invite.sent": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Вы пригласили %1$@ присоединиться к игре %2$@"
+    }
+  },
+  "ui.chat.invite.sentCard": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Приглашение отправлено"
+    }
+  },
+  "ui.chat.invite.sentUnknown": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Вы пригласили %@ присоединиться к вашей игре"
+    }
+  },
+  "ui.chat.inviteTo": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Пригласить сыграть в %@"
+    }
+  },
+  "ui.chat.inviteToJoin": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Пригласить присоединиться к игре %@"
+    }
+  },
+  "ui.chat.inviteToJoinUnknown": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Пригласить присоединиться к игре"
+    }
+  },
+  "ui.chat.inviteToUnknown": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Пригласить сыграть"
+    }
+  },
+  "ui.chat.loading": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Загрузка сообщений…"
+    }
+  },
+  "ui.chat.loadingOlder": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Загрузка предыдущих сообщений…"
+    }
+  },
+  "ui.chat.send": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Отправить"
+    }
+  },
+  "ui.chat.sendMessage": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Отправить сообщение"
+    }
+  },
+  "ui.chat.today": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Сегодня"
+    }
+  },
+  "ui.chat.typing": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "%@ печатает…"
+    }
+  },
+  "ui.chat.unavailable": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Чат недоступен, пока Steam восстанавливает подключение."
+    }
+  },
+  "ui.chat.unreadCount": {
+    "variations": {
+      "plural": {
+        "one": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld непрочитанное"
+          }
+        },
+        "few": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld непрочитанных"
+          }
+        },
+        "many": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld непрочитанных"
+          }
+        },
+        "other": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld непрочитанных"
+          }
+        }
+      }
+    }
+  },
+  "ui.chat.yesterday": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Вчера"
+    }
+  },
+  "ui.common.cancel": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Отмена"
+    }
+  },
+  "ui.common.dismiss_warning": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Закрыть предупреждение"
+    }
+  },
+  "ui.common.ok": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "ОК"
+    }
+  },
+  "ui.common.refresh": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Обновить"
+    }
+  },
+  "ui.common.retry": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Повторить"
+    }
+  },
+  "ui.filter.all": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Все"
+    }
+  },
+  "ui.filter.installed": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Установленные"
+    }
+  },
+  "ui.filter.library_named": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Фильтровать библиотеку %1$@"
+    }
+  },
+  "ui.filter.played": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Ранее запущенные"
+    }
+  },
+  "ui.filter.show_all": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Показать все игры"
+    }
+  },
+  "ui.friends.close": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Закрыть список друзей"
+    }
+  },
+  "ui.friends.collapsed": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Свёрнуто"
+    }
+  },
+  "ui.friends.empty": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Пока нет друзей."
+    }
+  },
+  "ui.friends.expanded": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Развёрнуто"
+    }
+  },
+  "ui.friends.inGame": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Играет в %@"
+    }
+  },
+  "ui.friends.inGameUnknown": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "В игре"
+    }
+  },
+  "ui.friends.lastKnownCount": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Последнее известное количество: %@"
+    }
+  },
+  "ui.friends.loading": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Загрузка списка друзей…"
+    }
+  },
+  "ui.friends.menu": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Друзья · %@"
+    }
+  },
+  "ui.friends.menuAuthenticationRequired": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Друзья · Войдите снова"
+    }
+  },
+  "ui.friends.menuInterrupted": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Друзья · Восстановление подключения…"
+    }
+  },
+  "ui.friends.menuLoading": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Друзья · Загрузка…"
+    }
+  },
+  "ui.friends.menuUnavailable": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Друзья · Недоступны"
+    }
+  },
+  "ui.friends.noOnline": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Нет друзей в сети."
+    }
+  },
+  "ui.friends.noResults": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "По вашему запросу ничего не найдено."
+    }
+  },
+  "ui.friends.offlineCount": {
+    "variations": {
+      "plural": {
+        "one": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не в сети · %lld"
+          }
+        },
+        "few": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не в сети · %lld"
+          }
+        },
+        "many": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не в сети · %lld"
+          }
+        },
+        "other": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не в сети · %lld"
+          }
+        }
+      }
+    }
+  },
+  "ui.friends.onlineCount": {
+    "variations": {
+      "plural": {
+        "one": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld в сети"
+          }
+        },
+        "few": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld в сети"
+          }
+        },
+        "many": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld в сети"
+          }
+        },
+        "other": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld в сети"
+          }
+        }
+      }
+    }
+  },
+  "ui.friends.presence.away": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Нет на месте"
+    }
+  },
+  "ui.friends.presence.busy": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Занят"
+    }
+  },
+  "ui.friends.presence.lookingToPlay": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Хочет играть"
+    }
+  },
+  "ui.friends.presence.lookingToTrade": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Хочет обмениваться"
+    }
+  },
+  "ui.friends.presence.offline": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не в сети"
+    }
+  },
+  "ui.friends.presence.online": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "В сети"
+    }
+  },
+  "ui.friends.presence.snooze": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Спит"
+    }
+  },
+  "ui.friends.presence.unknown": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Статус неизвестен"
+    }
+  },
+  "ui.friends.retry": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Повторить"
+    }
+  },
+  "ui.friends.search": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Поиск друзей"
+    }
+  },
+  "ui.friends.signIn": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Войти снова"
+    }
+  },
+  "ui.friends.stale": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Подключение прервано. Эти сведения могут быть устаревшими."
+    }
+  },
+  "ui.friends.title": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Друзья %@"
+    }
+  },
+  "ui.friends.unavailable": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Список друзей сейчас недоступен."
+    }
+  },
+  "ui.friends.unavailableShort": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Недоступно"
+    }
+  },
+  "ui.friends.unknownName": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Неизвестный игрок"
+    }
+  },
+  "ui.search.clear": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Очистить поиск"
+    }
+  },
+  "ui.search.owned_only": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Поиск выполняется только по вашим играм."
+    }
+  },
+  "ui.search.store": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Поиск в магазине %@"
+    }
+  },
+  "ui.search.placeholder": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Поиск"
+    }
+  },
+  "ui.search.store_library": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Поиск в библиотеке %1$@"
+    }
+  },
+  "ui.sort.library": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Сортировать библиотеку"
+    }
+  },
+  "ui.sort.library_named": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Сортировать библиотеку %1$@"
+    }
+  },
+  "ui.status.invisible": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Невидимый"
+    }
+  },
+  "ui.friends.totalCount": {
+    "variations": {
+      "plural": {
+        "one": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld друг"
+          }
+        },
+        "few": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld друга"
+          }
+        },
+        "many": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld друзей"
+          }
+        },
+        "other": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld друга"
+          }
+        }
+      }
+    }
+  },
+  "ui.common.close": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Закрыть"
+    }
+  },
+  "ui.chat.invitePicker.title": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Пригласить друзей сыграть в %@"
+    }
+  },
+  "ui.chat.invitePicker.titleUnknown": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Пригласить друзей сыграть"
+    }
+  },
+  "ui.chat.invitePicker.subtitle": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Выберите, кого пригласить. Игра продолжит работать."
+    }
+  },
+  "ui.chat.invitePicker.invite": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Пригласить"
+    }
+  },
+  "ui.chat.invitePicker.inviteNamed": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Пригласить %@"
+    }
+  },
+  "ui.chat.invitePicker.sent": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Отправлено в Steam"
+    }
+  },
+  "ui.chat.invitePicker.sentHelp": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Steam не подтверждает доставку приглашения. Если друг ничего не получил, поделитесь кодом подключения к игре, если он предусмотрен."
+    }
+  },
+  "ui.chat.invitePicker.unavailable": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Чат Steam восстанавливает подключение. После этого можно будет снова отправить приглашение."
+    }
+  }
+}
