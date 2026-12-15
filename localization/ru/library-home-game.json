@@ -1,0 +1,698 @@
+{
+  "ui.library.account_game_count": {
+    "variations": {
+      "plural": {
+        "one": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld игра в вашей библиотеке"
+          }
+        },
+        "few": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld игры в вашей библиотеке"
+          }
+        },
+        "many": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld игр в вашей библиотеке"
+          }
+        },
+        "other": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld игры в вашей библиотеке"
+          }
+        }
+      }
+    }
+  },
+  "ui.library.empty": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "В этой библиотеке нет игр"
+    }
+  },
+  "ui.library.fetching": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Загрузка библиотеки…"
+    }
+  },
+  "ui.library.game_count": {
+    "variations": {
+      "plural": {
+        "one": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld игра"
+          }
+        },
+        "few": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld игры"
+          }
+        },
+        "many": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld игр"
+          }
+        },
+        "other": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld игры"
+          }
+        }
+      }
+    }
+  },
+  "ui.library.no_games_found": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Игры не найдены"
+    }
+  },
+  "ui.library.refresh": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Обновить библиотеку"
+    }
+  },
+  "ui.library.store_accessibility": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Библиотека %1$@"
+    }
+  },
+  "ui.library.title": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Библиотека"
+    }
+  },
+  "ui.library.your_libraries": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Ваши библиотеки"
+    }
+  },
+  "ui.library.hero.open": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Открыть страницу игры"
+    }
+  },
+  "ui.library.loading_playtime": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Загрузка игрового времени…"
+    }
+  },
+  "ui.library.playtime_unavailable": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось загрузить игровое время."
+    }
+  },
+  "ui.library.game_accessibility": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "%1$@, последний запуск: %2$@"
+    }
+  },
+  "ui.library.demo": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Демоверсия"
+    }
+  },
+  "ui.library.beta": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Бета-версия"
+    }
+  },
+  "ui.library.playtest": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Тестирование"
+    }
+  },
+  "ui.home.recent": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Недавно запущенные"
+    }
+  },
+  "ui.home.verified": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "%@ — проверено"
+    }
+  },
+  "ui.home.installed": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Установлено на этом Mac"
+    }
+  },
+  "ui.home.installed_count": {
+    "variations": {
+      "plural": {
+        "one": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Установлена %lld игра"
+          }
+        },
+        "few": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Установлены %lld игры"
+          }
+        },
+        "many": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Установлено %lld игр"
+          }
+        },
+        "other": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Установлено %lld игры"
+          }
+        }
+      }
+    }
+  },
+  "ui.home.search_label": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Поиск по всем библиотекам"
+    }
+  },
+  "ui.home.results": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Результаты"
+    }
+  },
+  "ui.home.welcome_title": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Добро пожаловать в %@"
+    }
+  },
+  "ui.home.welcome_subtitle": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Войдите в аккаунт магазина, чтобы увидеть здесь все свои игры."
+    }
+  },
+  "ui.home.shelf_previous": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Назад"
+    }
+  },
+  "ui.home.shelf_next": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Вперёд"
+    }
+  },
+  "ui.home.signed_out": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Вход не выполнен"
+    }
+  },
+  "ui.home.sign_in_store": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Войти в %@"
+    }
+  },
+  "ui.game.delete_download": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Удалить загрузку"
+    }
+  },
+  "ui.game.delete_download_message": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Уже загруженные файлы будут удалены. При повторной загрузке игры процесс начнётся заново."
+    }
+  },
+  "ui.game.delete_download_title": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Удалить загрузку %@?"
+    }
+  },
+  "ui.game.launch_named": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Запустить %1$@"
+    }
+  },
+  "ui.game.launch_named_build": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Запустить %1$@ (%2$@)"
+    }
+  },
+  "ui.game.loading_news": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Загрузка новостей…"
+    }
+  },
+  "ui.game.manage": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Управление игрой"
+    }
+  },
+  "ui.game.manage_named": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Управление %@"
+    }
+  },
+  "ui.game.download_settings": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Настройки загрузки"
+    }
+  },
+  "ui.game.download_settings_named": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Настройки загрузки %@"
+    }
+  },
+  "ui.game.versions_title": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Версии"
+    }
+  },
+  "ui.game.versions_menu": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Другие версии…"
+    }
+  },
+  "ui.game.versions_add": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Загрузить другую версию"
+    }
+  },
+  "ui.game.versions_loading": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Загрузка списка версий…"
+    }
+  },
+  "ui.game.versions_branches": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Ветки"
+    }
+  },
+  "ui.game.versions_past_builds": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Предыдущие сборки"
+    }
+  },
+  "ui.game.versions_none": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "В магазине нет других версий этой игры."
+    }
+  },
+  "ui.game.versions_note": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Каждая версия устанавливается в отдельную папку рядом с остальными. Ветка обновляется так же, как текущая версия, а предыдущая сборка остаётся неизменной и не обновляется."
+    }
+  },
+  "ui.game.version_current": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Текущая версия"
+    }
+  },
+  "ui.game.version_build": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Сборка %@"
+    }
+  },
+  "ui.game.version_follows": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Обновляется"
+    }
+  },
+  "ui.game.version_frozen": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не обновляется"
+    }
+  },
+  "ui.game.version_show": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Показать"
+    }
+  },
+  "ui.game.version_show_named": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Показать версию %@"
+    }
+  },
+  "ui.game.version_download_named": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Загрузить версию %@"
+    }
+  },
+  "ui.game.version_shown": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Версия: %@"
+    }
+  },
+  "ui.game.metric.last_played": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "ПОСЛЕДНИЙ ЗАПУСК"
+    }
+  },
+  "ui.game.metric.playtime": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "ВРЕМЯ В ИГРЕ"
+    }
+  },
+  "ui.game.metric.expected_fps": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "ОЖИДАЕМЫЙ FPS"
+    }
+  },
+  "ui.game.metric.expected_fps_value": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "≈ %@"
+    }
+  },
+  "ui.game.metric.expected_fps_value_other_chip": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "≈ %1$@ на %2$@"
+    }
+  },
+  "ui.game.metric.expected_fps_help": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Медианное значение по %1$@ игровым сеансам пользователей Obelisk на %2$@. Нажмите, чтобы посмотреть данные для всех чипов на getobelisk.app."
+    }
+  },
+  "ui.game.metric.size": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "РАЗМЕР"
+    }
+  },
+  "ui.game.note": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "ПРИМЕЧАНИЕ OBELISK"
+    }
+  },
+  "ui.game.metric.space_required": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "ТРЕБУЕМОЕ МЕСТО"
+    }
+  },
+  "ui.game.never_launched": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Ни разу не запускалась"
+    }
+  },
+  "ui.game.never_played": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Ещё не играли"
+    }
+  },
+  "ui.game.news": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Новости"
+    }
+  },
+  "ui.game.no_recent_news": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Нет свежих новостей."
+    }
+  },
+  "ui.game.play": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Играть"
+    }
+  },
+  "ui.game.playtime_hours": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "%1$@ ч"
+    }
+  },
+  "ui.game.playtime_minutes": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "%1$lld мин"
+    }
+  },
+  "ui.game.read_article": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Читать статью"
+    }
+  },
+  "ui.game.show_files": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Показать файлы игры"
+    }
+  },
+  "ui.game.verify_files": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Проверить файлы игры"
+    }
+  },
+  "ui.game.uninstall": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Удалить игру"
+    }
+  },
+  "ui.game.uninstall_message": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Установленные файлы игры будут удалены. Вы сможете снова загрузить игру из библиотеки."
+    }
+  },
+  "ui.game.uninstall_title": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Удалить %@?"
+    }
+  },
+  "ui.game.achievements.empty": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "У этой игры нет достижений"
+    }
+  },
+  "ui.game.achievements.hidden": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Скрытое достижение"
+    }
+  },
+  "ui.game.achievements.loading": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Загрузка достижений…"
+    }
+  },
+  "ui.game.achievements.locked": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не получено"
+    }
+  },
+  "ui.game.achievements.show": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Показать достижения"
+    }
+  },
+  "ui.game.achievements.title": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Достижения"
+    }
+  },
+  "ui.game.achievements.unlocked": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Получено"
+    }
+  },
+  "ui.game.download_named": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Загрузить %1$@"
+    }
+  },
+  "ui.game.quit_named": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Выйти из %1$@"
+    }
+  },
+  "ui.game.force_quit_named": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Принудительно завершить %1$@"
+    }
+  },
+  "ui.game.force_quit_title": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Принудительно завершить %@?"
+    }
+  },
+  "ui.game.closing_help": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Игре отправлен запрос на завершение. Если она не отвечает, через несколько секунд её можно будет закрыть принудительно."
+    }
+  },
+  "ui.game.force_quit_help": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Игра не отвечает. Завершите её принудительно. Несохранённые данные будут потеряны."
+    }
+  },
+  "ui.game.force_quit_message": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Все несохранённые данные игры будут потеряны."
+    }
+  },
+  "ui.game.about": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Об игре"
+    }
+  },
+  "ui.game.developer": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Разработчик"
+    }
+  },
+  "ui.game.publisher": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Издатель"
+    }
+  },
+  "ui.game.release_date": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Дата выхода"
+    }
+  },
+  "ui.game.genres": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Жанры"
+    }
+  },
+  "ui.game.rating": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Оценка критиков"
+    }
+  },
+  "ui.game.rating_value": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "%lld/100"
+    }
+  },
+  "ui.game.languages": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Языки"
+    }
+  },
+  "ui.game.report": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Сообщить о проблеме"
+    }
+  },
+  "ui.game.report_named": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Сообщить о проблеме с %@"
+    }
+  },
+  "ui.game.build": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Версия игры"
+    }
+  },
+  "ui.game.build_mac": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Mac"
+    }
+  },
+  "ui.game.build_windows": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Windows"
+    }
+  },
+  "ui.game.build_installed": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Установлено"
+    }
+  }
+}
