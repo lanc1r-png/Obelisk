@@ -31,3 +31,10 @@
 - Added `localization/ru/stores-accounts.json`; format placeholders and overlap checked.
 - Next: audit related model keys, then downloads and installation.
 - Catalog integration, full validation and visual testing remain pending.
+
+### Downloads and store model messages
+
+- Added `downloads-installation.json` (89 keys), including transfers, queue, cloud saves and disk errors; two plural entries have all four Russian categories.
+- Added `stores-model.json` (67 keys), including authentication, Keychain and store errors.
+- Checked format placeholders and overlap with earlier fragments. Total: 405/1099 keys (36.9%).
+- Next: graphics and game launch. Full catalog integration and runtime testing pending.
