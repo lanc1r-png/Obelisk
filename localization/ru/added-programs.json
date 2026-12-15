@@ -1,0 +1,266 @@
+{
+  "ui.added.add": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Добавить программу"
+    }
+  },
+  "ui.added.add_title": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Добавить программу"
+    }
+  },
+  "ui.added.install": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Установить"
+    }
+  },
+  "ui.added.unreadable": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Obelisk не удалось прочитать список добавленных программ. Пока список недоступен, добавлять и изменять программы нельзя."
+    }
+  },
+  "ui.added.empty_title": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Добавьте свои игры"
+    }
+  },
+  "ui.added.empty_message": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Добавьте игру или приложение из любого источника: приложение Mac, программу Windows или её установщик, которые Obelisk запускает через Wine."
+    }
+  },
+  "ui.added.name": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Название"
+    }
+  },
+  "ui.added.kind_mac": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Приложение Mac"
+    }
+  },
+  "ui.added.kind_windows": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Программа Windows"
+    }
+  },
+  "ui.added.kind_installed": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Программа Windows, установленная через Obelisk"
+    }
+  },
+  "ui.added.kind_installer": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Установщик Windows"
+    }
+  },
+  "ui.added.role": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Тип файла"
+    }
+  },
+  "ui.added.role_program": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Сама игра или приложение"
+    }
+  },
+  "ui.added.role_installer": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Установщик"
+    }
+  },
+  "ui.added.role_program_help": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Obelisk запускает программу из её текущего расположения."
+    }
+  },
+  "ui.added.role_installer_help": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Obelisk запускает установщик в отдельной среде Windows, а затем запускает установленную программу. Установщики работают через Wine macOS."
+    }
+  },
+  "ui.added.rename": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Переименовать"
+    }
+  },
+  "ui.added.rename_save": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Сохранить"
+    }
+  },
+  "ui.added.remove": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Удалить из Obelisk"
+    }
+  },
+  "ui.added.remove_title": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Удалить %@ из Obelisk?"
+    }
+  },
+  "ui.added.remove_message": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Файлы останутся на Mac. Obelisk удалит сведения об оформлении и времени в игре."
+    }
+  },
+  "ui.added.remove_installed_message": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Obelisk удалит файлы, созданные установщиком, включая хранящиеся там сохранения, а также оформление, время в игре и настройки запуска."
+    }
+  },
+  "ui.added.artwork": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Оформление"
+    }
+  },
+  "ui.added.choose_cover": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Выбрать обложку…"
+    }
+  },
+  "ui.added.choose_hero": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Выбрать баннер…"
+    }
+  },
+  "ui.added.reset_cover": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Использовать стандартную обложку"
+    }
+  },
+  "ui.added.reset_hero": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Использовать стандартный баннер"
+    }
+  },
+  "ui.added.choose_program": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Выбрать программу для запуска"
+    }
+  },
+  "ui.added.other_running": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Другая добавленная программа уже запущена."
+    }
+  },
+  "ui.added.installer_title": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Установка"
+    }
+  },
+  "ui.added.installer_message": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Кнопка «Установить» запускает установщик. После его завершения Obelisk сохранит установленную программу в списке. Если программа не найдена, выберите её на диске C: этой установки."
+    }
+  },
+  "ui.added.installer_found": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Установщик создал несколько программ. Выберите нужную для запуска."
+    }
+  },
+  "ui.added.choose": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Выбрать"
+    }
+  },
+  "ui.added.browse_drive": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Открыть диск C:…"
+    }
+  },
+  "ui.added.kind": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Тип"
+    }
+  },
+  "ui.added.location": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Расположение"
+    }
+  },
+  "ui.added.added_on": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Дата добавления"
+    }
+  },
+  "ui.added.remove_windows_message": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Файлы останутся на Mac. Obelisk удалит среду Windows вместе с хранящимися в ней сохранениями, а также сведения об оформлении, времени в игре и настройках запуска."
+    }
+  },
+  "ui.added.kind_package": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Пакет Windows Installer"
+    }
+  },
+  "ui.added.count": {
+    "variations": {
+      "plural": {
+        "one": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld программа"
+          }
+        },
+        "few": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld программы"
+          }
+        },
+        "many": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld программ"
+          }
+        },
+        "other": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld программы"
+          }
+        }
+      }
+    }
+  }
+}
