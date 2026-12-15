@@ -70,3 +70,10 @@
 - Added `backend-steam-3.json` (93 keys) and `system-model.json` (87 keys).
 - Read back all 15 fragments: 1099/1099 unique keys; missing 0, duplicates 0, unknown 0.
 - Next: merge catalog, register Russian language, update validation and tests. Runtime and visual testing remain pending.
+
+### Catalog integration and static review
+
+- Added merge script and integrated all 1099 Russian entries, including 15 plural records.
+- Compared the integrated catalog with commit 1121826691f0fd05280666d9469d818f52445eef after removing only ru: parsed catalogs are identical. Russian placeholder checks passed.
+- Added Flag-ru asset, updated localization verifier and Swift tests. Existing automatic language discovery is retained.
+- Next: run both Python checks, regenerate Xcode project, build and run LocalizationTests on macOS. No macOS build or runtime tests have been executed in this session.
