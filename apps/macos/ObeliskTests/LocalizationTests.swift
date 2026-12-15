@@ -39,6 +39,26 @@ final class LocalizationTests: XCTestCase {
         XCTAssertEqual(LocalizedStrings(language: "pt-BR").string("app.library"), "Biblioteca")
     }
 
+    func testRussianLocalization() throws {
+        for identifier in ["ru", "ru-RU", "ru_RU", "ru-KZ"] {
+            XCTAssertEqual(L10n.resolvedLanguage(preferredLanguages: [identifier]), "ru")
+        }
+        XCTAssertEqual(AppLanguage.name(of: "ru"), "Русский")
+        XCTAssertEqual(AppLanguage.language("ru").flags, ["Flag-ru"])
+        XCTAssertEqual(GameLocale.variable(preferredLanguages: ["ru"]), "ru_RU.UTF-8")
+        let russian = LocalizedStrings(language: "ru-RU")
+        XCTAssertEqual(russian.string("app.library"), "Библиотека")
+        for (count, expected) in [(0, "0 игр"), (1, "1 игра"), (2, "2 игры"), (5, "5 игр"),
+                                  (11, "11 игр"), (21, "21 игра"), (22, "22 игры"), (25, "25 игр"), (101, "101 игра")] {
+            XCTAssertEqual(russian.string("ui.library.game_count", arguments: [Int64(count)],
+                                          locale: Locale(identifier: "ru_RU")), expected)
+        }
+        XCTAssertEqual(russian.message("backend.epic.unauthorized"), "Срок действия сеанса Epic Games истёк. Войдите снова.")
+        let payload = try JSONSerialization.data(withJSONObject: ["key": "backend.epic.http", "args": ["503"]])
+        XCTAssertEqual(russian.message(try XCTUnwrap(String(data: payload, encoding: .utf8))),
+                       "Epic Games не может обработать этот запрос (HTTP 503).")
+    }
+
     func testItalianIsTranslatedWithItsPlurals() {
         let italian = LocalizedStrings(language: "it")
         XCTAssertEqual(italian.string("app.library", arguments: [], locale: Locale(identifier: "it")), "Libreria")
@@ -61,8 +81,10 @@ final class LocalizationTests: XCTestCase {
     }
 
     func testTheLanguageChoicesAreTheMacsThenEveryTranslationByItsOwnName() {
-        XCTAssertEqual(AppLanguage.choices,
-                       [.system] + ["de", "en", "es", "fr", "it", "pt-BR", "ja", "zh-Hans"].map(AppLanguage.language))
+        XCTAssertEqual(AppLanguage.choices.first, .system)
+        XCTAssertEqual(Set(AppLanguage.choices.dropFirst()), Set(["de", "en", "es", "fr", "it", "pt-BR", "ru", "ja", "zh-Hans"].map(AppLanguage.language)))
+        let names = AppLanguage.choices.dropFirst().compactMap(\.code).map(AppLanguage.name(of:))
+        XCTAssertEqual(names, names.sorted { $0.localizedStandardCompare($1) == .orderedAscending })
         for (code, name) in [("de", "Deutsch"), ("en", "English"), ("es", "Español"), ("fr", "Français"), ("it", "Italiano"),
                              ("ja", "日本語"), ("pt-BR", "Português (Brasil)"), ("zh-Hans", "简体中文")] {
             XCTAssertEqual(AppLanguage.name(of: code), name)
@@ -87,7 +109,7 @@ final class LocalizationTests: XCTestCase {
     }
 
     func testBothTranslationsArePackagedAndUnsupportedLanguagesUseEnglish() {
-        for code in ["de", "en", "es", "fr", "it", "ja", "pt-BR", "zh-Hans"] {
+        for code in ["de", "en", "es", "fr", "it", "ja", "pt-BR", "ru", "zh-Hans"] {
             XCTAssertTrue(Bundle.main.localizations.contains(code), code)
         }
         XCTAssertEqual(Bundle.main.developmentLocalization, "en")
