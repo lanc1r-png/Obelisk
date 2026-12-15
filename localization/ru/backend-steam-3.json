@@ -1,0 +1,560 @@
+{
+  "backend.steam.format.decryptionFailed": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось расшифровать контент Steam."
+    }
+  },
+  "backend.steam.format.invalidAesBlockSize": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Недопустимый размер блока AES."
+    }
+  },
+  "backend.steam.format.invalidBlockSize": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Недопустимый размер блока."
+    }
+  },
+  "backend.steam.format.invalidCdnChunkSize": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Недопустимый размер блока CDN."
+    }
+  },
+  "backend.steam.format.invalidChunkChecksum": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Недопустимая контрольная сумма или размер блока."
+    }
+  },
+  "backend.steam.format.invalidCompressedData": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Сжатые данные недействительны."
+    }
+  },
+  "backend.steam.format.invalidEncryptedFileName": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Недопустимое зашифрованное имя файла."
+    }
+  },
+  "backend.steam.format.invalidManifestCrc": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Недопустимая CRC манифеста."
+    }
+  },
+  "backend.steam.format.invalidManifestSection": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Неизвестный или повторяющийся раздел манифеста."
+    }
+  },
+  "backend.steam.format.invalidProtobufInventory": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Недействительный список содержимого protobuf."
+    }
+  },
+  "backend.steam.format.invalidProtobufMetadata": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Недействительные метаданные protobuf."
+    }
+  },
+  "backend.steam.format.invalidUtf8FileName": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Имя файла не является допустимым текстом UTF-8."
+    }
+  },
+  "backend.steam.format.invalidVzipChecksum": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Недопустимая CRC или размер VZip."
+    }
+  },
+  "backend.steam.format.invalidVzipDictionary": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Недопустимый размер или словарь VZip."
+    }
+  },
+  "backend.steam.format.invalidVzipEnvelope": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Недействительный контейнер VZip."
+    }
+  },
+  "backend.steam.format.invalidVzstdChecksum": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Недопустимая CRC или размер VZstd."
+    }
+  },
+  "backend.steam.format.invalidVzstdEnvelope": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Недействительный контейнер VZstd."
+    }
+  },
+  "backend.steam.format.invalidZipChecksum": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Недопустимая CRC или размер ZIP."
+    }
+  },
+  "backend.steam.format.invalidZipDirectory": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Недействительный каталог ZIP."
+    }
+  },
+  "backend.steam.format.invalidZipHeader": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Недействительный заголовок ZIP или неподдерживаемый формат."
+    }
+  },
+  "backend.steam.format.invalidZipSizes": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Недопустимые размеры ZIP."
+    }
+  },
+  "backend.steam.format.invalidZstandardChecksum": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Недопустимая CRC или размер Zstandard."
+    }
+  },
+  "backend.steam.format.invalidZstandardHeader": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Недействительный заголовок Zstandard."
+    }
+  },
+  "backend.steam.format.inventoryMissing": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Манифест не содержит списка содержимого."
+    }
+  },
+  "backend.steam.format.lzmaFailed": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось распаковать данные LZMA."
+    }
+  },
+  "backend.steam.format.lzmaOutputTooLarge": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Размер распакованных данных LZMA превышает указанный в манифесте."
+    }
+  },
+  "backend.steam.format.metadataMissing": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Отсутствуют метаданные манифеста."
+    }
+  },
+  "backend.steam.format.signatureMissing": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Отсутствует раздел подписи манифеста."
+    }
+  },
+  "backend.steam.format.trailingManifestData": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "После конца манифеста обнаружены дополнительные данные."
+    }
+  },
+  "backend.steam.format.truncatedBlock": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Блок данных обрезан."
+    }
+  },
+  "backend.steam.format.truncatedInteger": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Целое число обрезано."
+    }
+  },
+  "backend.steam.format.unknownCompression": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Неизвестный формат сжатия Steam."
+    }
+  },
+  "backend.steam.format.unsupportedZipCompression": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Метод сжатия ZIP не поддерживается."
+    }
+  },
+  "backend.steam.format.zipDirectoryMissing": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Каталог ZIP отсутствует."
+    }
+  },
+  "backend.steam.format.zipFileCount": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Контейнер ZIP должен содержать ровно один файл."
+    }
+  },
+  "backend.steam.friends.authenticationRequired": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Срок действия сеанса Steam истёк. Войдите снова."
+    }
+  },
+  "backend.steam.kv.documentTooLarge": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "слишком большой документ"
+    }
+  },
+  "backend.steam.kv.excessiveNesting": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "чрезмерная вложенность"
+    }
+  },
+  "backend.steam.kv.invalid": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Недействительные метаданные Steam: %@"
+    }
+  },
+  "backend.steam.kv.invalidUtf8": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "текст не в кодировке UTF-8"
+    }
+  },
+  "backend.steam.kv.missingKeyOrBrace": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "отсутствует ключ или фигурная скобка"
+    }
+  },
+  "backend.steam.kv.missingValue": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "отсутствует значение"
+    }
+  },
+  "backend.steam.kv.tooManyFields": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "слишком много полей"
+    }
+  },
+  "backend.steam.kv.trailingBytes": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "лишние байты в пакете"
+    }
+  },
+  "backend.steam.kv.truncatedBinaryString": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "обрезанная двоичная строка"
+    }
+  },
+  "backend.steam.kv.truncatedEscape": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "обрезанная управляющая последовательность"
+    }
+  },
+  "backend.steam.kv.truncatedPackage": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "обрезанный пакет"
+    }
+  },
+  "backend.steam.kv.unknownPackageVersion": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "неизвестная версия пакета"
+    }
+  },
+  "backend.steam.kv.unsupportedBinaryType": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "неподдерживаемый двоичный тип"
+    }
+  },
+  "backend.steam.kv.unterminatedString": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "незавершённая строка"
+    }
+  },
+  "backend.steam.launch.directoryMissing": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось найти папку установки игры."
+    }
+  },
+  "backend.steam.launch.directoryUnreadable": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось прочитать папку установки игры."
+    }
+  },
+  "backend.steam.launch.executableMissing": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Steam не указал файл для запуска."
+    }
+  },
+  "backend.steam.launch.fileMissing": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось найти файл или папку для запуска. Проверьте файлы игры."
+    }
+  },
+  "backend.steam.launch.incompleteEscape": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Аргументы Steam заканчиваются незавершённой управляющей последовательностью."
+    }
+  },
+  "backend.steam.launch.invalidApplication": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Приложение игры для macOS недействительно. Проверьте файлы."
+    }
+  },
+  "backend.steam.launch.invalidArguments": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Аргументы запуска, предоставленные Steam, недействительны."
+    }
+  },
+  "backend.steam.launch.invalidPath": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Steam предоставил абсолютный или недопустимый путь запуска."
+    }
+  },
+  "backend.steam.launch.invalidUtf8Path": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Путь установки игры не является допустимым текстом UTF-8."
+    }
+  },
+  "backend.steam.launch.invalidWorkingDirectory": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Рабочая папка игры недействительна. Проверьте файлы."
+    }
+  },
+  "backend.steam.launch.linkOutsideGame": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Ссылка игры указывает за пределы папки установки."
+    }
+  },
+  "backend.steam.launch.noCompatibleConfiguration": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Steam не предоставляет конфигурацию запуска, совместимую с этой установкой."
+    }
+  },
+  "backend.steam.launch.notExecutable": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Файл запуска, предоставленный Steam, не является исполняемым."
+    }
+  },
+  "backend.steam.launch.pathOutsideGame": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Путь запуска указывает за пределы папки игры."
+    }
+  },
+  "backend.steam.launch.platformUnavailable": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Steam не предоставляет эту игру для установленной платформы."
+    }
+  },
+  "backend.steam.launch.unclosedQuotes": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Аргументы Steam содержат незакрытые кавычки."
+    }
+  },
+  "backend.steam.launch.windowsExecutable": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Файл запуска, предоставленный Steam, является программой Windows."
+    }
+  },
+  "backend.steam.news.incompatibleFormat": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Формат новостей Steam несовместим."
+    }
+  },
+  "backend.steam.news.incompleteResponse": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Ответ службы новостей Steam неполный."
+    }
+  },
+  "backend.steam.news.loadFailed": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось загрузить новости Steam."
+    }
+  },
+  "backend.steam.news.responseTooLarge": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Ответ службы новостей Steam слишком велик."
+    }
+  },
+  "backend.steam.news.unavailable": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Новости Steam временно недоступны."
+    }
+  },
+  "backend.steam.news.wrongGame": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Steam вернул новости другой игры."
+    }
+  },
+  "backend.steam.verification.workerFailed": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Проверка файла неожиданно прервалась."
+    }
+  },
+  "backend.steam.runtime.sessionBusy": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Сеанс игры Steam уже активен или восстанавливается."
+    }
+  },
+  "backend.steam.cloud.network": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Steam Cloud недоступен. Локальные сохранения сохранены."
+    }
+  },
+  "backend.steam.cloud.authentication": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Подключите аккаунт, которому принадлежат эти сохранения, для их синхронизации."
+    }
+  },
+  "backend.steam.cloud.preferences": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Облачная синхронизация отключена или не удалось проверить её настройки."
+    }
+  },
+  "backend.steam.cloud.unsupported": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Правила облачных сохранений этой игры пока не поддерживаются."
+    }
+  },
+  "backend.steam.cloud.rulesChanged": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Правила облачных сохранений игры изменились. Переустановите игру, чтобы отправить это сохранение."
+    }
+  },
+  "backend.steam.cloud.conflict": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Локальные и облачные сохранения изменились. Выберите нужную версию."
+    }
+  },
+  "backend.steam.cloud.storage": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось безопасно архивировать или проверить сохранения."
+    }
+  },
+  "backend.steam.cloud.ownership": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Эти локальные сохранения принадлежат другому аккаунту, и безопасно переключить их не удалось."
+    }
+  },
+  "backend.steam.cloud.recovery": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Перед продолжением необходимо восстановить прерванную операцию с сохранениями."
+    }
+  },
+  "backend.steam.cloud.uncertain": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Облачная синхронизация не удалась. Локальные сохранения не потеряны. Obelisk повторит попытку при следующем запуске."
+    }
+  },
+  "backend.steam.cloud.changed": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Сохранения изменились после последнего сравнения. Повторите попытку, чтобы сравнить актуальные версии."
+    }
+  },
+  "backend.steam.cloud.quota": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Steam сейчас не может принять эти сохранения. Освободите место в облаке или повторите попытку позже."
+    }
+  },
+  "backend.steam.achievements.invalidResponse": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Steam вернул противоречивые данные о достижениях. Повторите попытку."
+    }
+  },
+  "backend.steam.components.downloadFailed": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Obelisk не удалось загрузить с серверов Valve компоненты Steam, необходимые для игр. Проверьте подключение и повторите попытку."
+    }
+  },
+  "backend.steam.components.unavailable": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Valve больше не предоставляет компоненты Steam, используемые этой версией Obelisk. Обновите Obelisk для запуска игр Steam."
+    }
+  },
+  "backend.steam.components.damaged": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Компоненты Steam, загруженные с серверов Valve, повреждены. Запустите игру снова для повторной загрузки."
+    }
+  },
+  "backend.steam.components.storageFailed": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Obelisk не удалось сохранить загруженные компоненты Steam. Проверьте свободное место на диске и повторите попытку."
+    }
+  },
+  "backend.steam.components.cancelled": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Загрузка компонентов Steam отменена."
+    }
+  }
+}
