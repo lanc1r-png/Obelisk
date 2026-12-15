@@ -52,3 +52,9 @@
 - Added `overlay-support-storage.json` (77 keys): overlay, invitations, purchase authorization, reports, support and disk dialogs.
 - Checked format placeholders, Russian plural categories and overlap. Total: 670/1099 keys. Remaining UI keys: 0.
 - Next: remaining model and backend messages, followed by catalog integration and full validation.
+
+### Backend translation — part 1
+
+- Added `backend-epic.json` (49 keys) and `backend-gog-xbox.json` (75 keys).
+- Checked format placeholders and overlap with previous fragments. Total: 794/1099 keys (72.2%).
+- Remaining: Steam backend and other model/backend/app keys (305 keys). Full integration and runtime testing pending.
