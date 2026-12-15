@@ -1,0 +1,524 @@
+{
+  "app.library": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Библиотека"
+    }
+  },
+  "app.refreshLibrary": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Обновить библиотеку"
+    }
+  },
+  "app.settings": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Настройки…"
+    }
+  },
+  "model.appearance.dark": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Тёмная"
+    }
+  },
+  "model.appearance.light": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Светлая"
+    }
+  },
+  "model.appearance.system": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Системная"
+    }
+  },
+  "model.friends.authenticationRequired": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Срок действия сеанса истёк. Войдите снова, чтобы обновить список друзей."
+    }
+  },
+  "model.friends.reconnectFailed": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось восстановить подключение. Отображается последний полученный список друзей."
+    }
+  },
+  "model.friends.unavailable": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось загрузить список друзей. Повторите попытку."
+    }
+  },
+  "model.section.epic.subtitle": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Ваша библиотека Epic Games."
+    }
+  },
+  "model.section.epic.title": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Epic"
+    }
+  },
+  "model.section.gog.subtitle": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Ваши игры GOG."
+    }
+  },
+  "model.section.xbox.subtitle": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Ваши игры Xbox для ПК, включая Game Pass."
+    }
+  },
+  "model.section.gog.title": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "GOG"
+    }
+  },
+  "model.section.xbox.title": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Xbox"
+    }
+  },
+  "model.section.home.title": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Главная"
+    }
+  },
+  "model.section.settings.title": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Настройки"
+    }
+  },
+  "model.section.steam.subtitle": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Вся ваша библиотека Steam в одном месте."
+    }
+  },
+  "model.section.steam.title": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Steam"
+    }
+  },
+  "model.library.sort.lastPlayed": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Последний запуск"
+    }
+  },
+  "model.library.sort.name": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Название"
+    }
+  },
+  "model.library.sort.playtime": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Время в игре"
+    }
+  },
+  "model.library.sort.achievements": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Достижения"
+    }
+  },
+  "model.library.sort.dateAdded": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Дата добавления"
+    }
+  },
+  "model.library.sort.size": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Размер на диске"
+    }
+  },
+  "model.library.sortMenu.lastPlayed": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Сортировать по последнему запуску"
+    }
+  },
+  "model.library.sortMenu.name": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Сортировать по названию"
+    }
+  },
+  "model.library.sortMenu.playtime": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Сортировать по времени в игре"
+    }
+  },
+  "model.library.sortMenu.achievements": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Сортировать по полученным достижениям"
+    }
+  },
+  "model.library.sortMenu.dateAdded": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Сортировать по дате добавления в библиотеку"
+    }
+  },
+  "model.library.sortMenu.size": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Сортировать по размеру на диске"
+    }
+  },
+  "model.steam.otherGameRunning": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Другая игра Steam ещё запущена. Закройте её перед запуском игры Steam."
+    }
+  },
+  "model.steam.gameDisconnected": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Игра потеряла подключение к Steam, но продолжает работать."
+    }
+  },
+  "model.steam.gameHostLost": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Среда Steam недоступна. Закройте игру обычным способом перед повторным запуском."
+    }
+  },
+  "model.steam.recoveringSession": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Восстановление сеанса игры Steam…"
+    }
+  },
+  "backend.runtime.macBuildNotNative": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Эта сборка для Mac не работает нативно на Apple silicon. Удалите игру и установите её снова: Obelisk установит версию для Windows, если она доступна в магазине."
+    }
+  },
+  "backend.install.macBuildNotNative": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Сборка этой игры для Mac не работает нативно на Apple silicon, а версия для Windows отсутствует в магазине."
+    }
+  },
+  "backend.cloud.sharedSavesInUse": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Эти сохранения уже используются той же игрой с другой платформы."
+    }
+  },
+  "backend.transfer.preparing": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Подготовка загрузки…"
+    }
+  },
+  "backend.transfer.upToDate": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Файлы проверены и актуальны."
+    }
+  },
+  "backend.transfer.complete": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Загрузка завершена, файлы проверены."
+    }
+  },
+  "backend.transfer.stopped": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Загрузка остановлена. Проверенные данные будут использованы при возобновлении."
+    }
+  },
+  "model.game.launch": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Запустить"
+    }
+  },
+  "model.game.running": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Запущено"
+    }
+  },
+  "model.game.quit": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Завершить"
+    }
+  },
+  "model.game.closing": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Завершение…"
+    }
+  },
+  "model.game.forceQuit": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Принудительно завершить"
+    }
+  },
+  "model.game.launching": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Запуск…"
+    }
+  },
+  "backend.runtime.invalidApplication": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Приложение игры для macOS не содержит действительного исполняемого файла."
+    }
+  },
+  "backend.runtime.notExecutable": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Файл запуска игры не является исполняемым. Проверьте файлы повторно."
+    }
+  },
+  "backend.runtime.rosettaUnavailable": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Для запуска этой игры требуется Rosetta. Попробуйте установить её снова."
+    }
+  },
+  "backend.runtime.wineIncomplete": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "В Wine, используемом для запуска игр Windows, отсутствуют файлы. Возможно, их удалило защитное ПО, например антивирус. Добавьте папку библиотеки Obelisk (Настройки › Хранилище) в исключения, удалите находящуюся в ней папку «Voile», затем запустите игру снова."
+    }
+  },
+  "backend.runtime.wineUnavailable": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Wine, необходимый для запуска игр Windows, не установлен. Запустите игру снова, чтобы установить его."
+    }
+  },
+  "backend.voile.downloadFailed": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Obelisk не удалось загрузить Wine, необходимый для запуска игр Windows. Проверьте подключение и повторите попытку."
+    }
+  },
+  "backend.voile.damaged": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Загруженная копия Wine повреждена. Запустите игру снова для повторной загрузки."
+    }
+  },
+  "backend.voile.storageFailed": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Obelisk не удалось установить Wine в свою библиотеку. Проверьте свободное место на диске и повторите попытку."
+    }
+  },
+  "backend.voile.cancelled": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Установка Wine отменена."
+    }
+  },
+  "model.game.installingVoile": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Загрузка Voile…"
+    }
+  },
+  "model.game.installingSteamComponents": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Загрузка компонентов Steam…"
+    }
+  },
+  "app.menu.open": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Открыть Obelisk"
+    }
+  },
+  "app.menu.quit": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Завершить Obelisk"
+    }
+  },
+  "app.quit.running.title": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Игра запущена"
+    }
+  },
+  "app.quit.running.message": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "При завершении Obelisk игра будет остановлена. Перед выходом Obelisk синхронизирует её облачные сохранения."
+    }
+  },
+  "app.quit.stop": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Остановить игру и выйти"
+    }
+  },
+  "app.restart.running.message": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "При перезапуске Obelisk игра будет остановлена. Перед перезапуском Obelisk синхронизирует её облачные сохранения."
+    }
+  },
+  "app.restart.stop": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Остановить игру и перезапустить"
+    }
+  },
+  "app.checkForUpdates": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Проверить обновления…"
+    }
+  },
+  "app.update.running.message": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "При обновлении Obelisk игра будет остановлена. Перед перезапуском Obelisk синхронизирует её облачные сохранения."
+    }
+  },
+  "app.update.stop": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Остановить игру и обновить"
+    }
+  },
+  "backend.launchSettings.notSaved": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Obelisk не удалось сохранить настройки запуска."
+    }
+  },
+  "backend.install.macBuildUnavailable": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Obelisk не может установить сборку этой игры для Mac. Используйте версию для Windows."
+    }
+  },
+  "backend.install.versionUnavailable": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Магазин больше не предоставляет эту версию игры."
+    }
+  },
+  "model.section.other.title": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Другое"
+    }
+  },
+  "model.section.other.subtitle": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Игры и приложения, добавленные вами из сторонних источников."
+    }
+  },
+  "model.added.recoveringSession": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Повторное подключение к запущенной программе…"
+    }
+  },
+  "backend.added.notAProgram": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Этот файл не является приложением Mac, программой Windows или пакетом Windows Installer."
+    }
+  },
+  "backend.added.arm": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Программы и пакеты Windows для ARM пока не поддерживаются."
+    }
+  },
+  "backend.added.intel": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Приложения Mac, созданные только для Intel Mac, пока не поддерживаются."
+    }
+  },
+  "backend.added.notAnImage": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Выберите изображение PNG, JPEG, HEIC, WebP, GIF, TIFF или BMP размером не более 32 МБ."
+    }
+  },
+  "backend.added.storage": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Obelisk не удалось сохранить изменение. Повторите попытку."
+    }
+  },
+  "backend.added.missing": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Этой программы больше нет в Obelisk."
+    }
+  },
+  "backend.added.busy": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Программа запущена или изменяется. Повторите попытку после завершения операции."
+    }
+  },
+  "backend.added.session": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось запустить программу. Повторите попытку."
+    }
+  },
+  "backend.added.cancelled": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Запуск остановлен"
+    }
+  },
+  "backend.added.unsupported": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Эту программу нельзя запустить на данном Mac."
+    }
+  },
+  "backend.added.moved": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Программа больше не находится по исходному пути. Верните её на место или удалите из списка и добавьте снова."
+    }
+  },
+  "backend.added.invalidSession": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Obelisk потерял связь с сеансом этой программы. Повторите попытку."
+    }
+  }
+}
