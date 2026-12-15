@@ -45,3 +45,10 @@
 - Added `added-programs.json` (40 keys): third-party programs, installers and removal warnings, including Russian plural forms.
 - Checked format placeholders and overlap with earlier fragments. Total: 507/1099 keys (46.1%).
 - Next: remaining interface, including games-folder dialogs, friends, chat, overlay and support. Full integration and runtime testing pending.
+
+### Remaining interface
+
+- Added `social-common.json` (86 keys): friends, chat, search, filters and common controls.
+- Added `overlay-support-storage.json` (77 keys): overlay, invitations, purchase authorization, reports, support and disk dialogs.
+- Checked format placeholders, Russian plural categories and overlap. Total: 670/1099 keys. Remaining UI keys: 0.
+- Next: remaining model and backend messages, followed by catalog integration and full validation.
