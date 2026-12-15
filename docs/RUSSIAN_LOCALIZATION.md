@@ -38,3 +38,10 @@
 - Added `stores-model.json` (67 keys), including authentication, Keychain and store errors.
 - Checked format placeholders and overlap with earlier fragments. Total: 405/1099 keys (36.9%).
 - Next: graphics and game launch. Full catalog integration and runtime testing pending.
+
+### Graphics and launch settings
+
+- Added `graphics-launch.json` (62 keys): launch settings, graphics backends, MetalFX, FPS limits, Rosetta and Voile.
+- Added `added-programs.json` (40 keys): third-party programs, installers and removal warnings, including Russian plural forms.
+- Checked format placeholders and overlap with earlier fragments. Total: 507/1099 keys (46.1%).
+- Next: remaining interface, including games-folder dialogs, friends, chat, overlay and support. Full integration and runtime testing pending.
