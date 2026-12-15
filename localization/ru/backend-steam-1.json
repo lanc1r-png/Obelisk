@@ -1,0 +1,392 @@
+{
+  "backend.steam.chat.emptyMessage": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Сообщение пустое."
+    }
+  },
+  "backend.steam.chat.invalidRecipient": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Этот аккаунт Steam не может получать сообщения."
+    }
+  },
+  "backend.steam.chat.notFriends": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Отправлять сообщения можно только друзьям в Steam."
+    }
+  },
+  "backend.steam.chat.rateLimited": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Steam ограничивает отправку сообщений. Повторите попытку чуть позже."
+    }
+  },
+  "backend.steam.cm.action.chat": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "запрос чата"
+    }
+  },
+  "backend.steam.invite.unavailable": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Сейчас игра не может отправить приглашение."
+    }
+  },
+  "backend.steam.join.unavailable": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Сейчас нельзя присоединиться к этой игре."
+    }
+  },
+  "backend.steam.runtime.cancelled": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Запуск Steam отменён."
+    }
+  },
+  "backend.steam.runtime.invalidSession": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Подключите аккаунт Steam повторно перед запуском игры."
+    }
+  },
+  "backend.steam.runtime.unavailable": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Компоненты Steam, используемые Obelisk для запуска игр, недоступны. Запустите игру снова или переустановите Obelisk, если проблема сохраняется."
+    }
+  },
+  "backend.steam.runtime.versionMismatch": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Эта версия среды Steam пока не поддерживается."
+    }
+  },
+  "backend.steam.runtime.startFailed": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось запустить нативную среду Steam."
+    }
+  },
+  "backend.steam.runtime.authenticationFailed": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Нативной среде Steam не удалось войти в ваш аккаунт."
+    }
+  },
+  "backend.steam.runtime.ownershipFailed": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Steam не смог подтвердить вашу лицензию на игру."
+    }
+  },
+  "backend.steam.runtime.timeout": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Подготовка игры в Steam заняла слишком много времени. Повторите попытку."
+    }
+  },
+  "backend.steam.runtime.storageFailed": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Obelisk не удалось подготовить локальные файлы среды Steam."
+    }
+  },
+  "backend.steam.runtime.apiMissing": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Obelisk не удалось найти поддерживаемую библиотеку Steamworks в этой игре."
+    }
+  },
+  "backend.steam.auth.agreementRequired": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Войдите в Steam, примите соглашение аккаунта и повторите попытку."
+    }
+  },
+  "backend.steam.auth.credentialsRejected": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Steam отклонил имя аккаунта или пароль."
+    }
+  },
+  "backend.steam.auth.expired": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Срок действия запроса на вход истёк. Начните вход заново."
+    }
+  },
+  "backend.steam.auth.guardRejected": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Код Steam Guard неверен или просрочен."
+    }
+  },
+  "backend.steam.auth.http": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Служба входа Steam вернула HTTP %@."
+    }
+  },
+  "backend.steam.auth.invalidCredentialsInput": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Введите имя аккаунта Steam и пароль."
+    }
+  },
+  "backend.steam.auth.network": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось подключиться к службе входа Steam."
+    }
+  },
+  "backend.steam.auth.protocol": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Ответ службы входа Steam недействителен или несовместим."
+    }
+  },
+  "backend.steam.auth.rateLimited": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Steam ограничивает попытки входа. Повторите попытку позже."
+    }
+  },
+  "backend.steam.auth.steam": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Steam отклонил вход (результат %@)."
+    }
+  },
+  "backend.steam.auth.unsupportedConfirmation": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Этот способ Steam Guard недоступен для текущей попытки входа."
+    }
+  },
+  "backend.steam.cache.directoryMissing": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Папка установки отсутствует."
+    }
+  },
+  "backend.steam.cache.manifestDepotMismatch": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Кэшированный манифест не соответствует запрошенному депо."
+    }
+  },
+  "backend.steam.cache.manifestTooLarge": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Архив манифеста слишком велик для кэширования."
+    }
+  },
+  "backend.steam.client.chooseExistingFolder": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Выберите существующую папку загрузки."
+    }
+  },
+  "backend.steam.client.connectionInitFailed": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось инициализировать защищённое подключение к Steam."
+    }
+  },
+  "backend.steam.client.depot": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Депо %@"
+    }
+  },
+  "backend.steam.client.downloadInProgress": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Загрузка уже выполняется."
+    }
+  },
+  "backend.steam.client.downloadStopped": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Загрузка остановлена. Проверенные данные будут использованы при возобновлении."
+    }
+  },
+  "backend.steam.client.gameNotOwned": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "В лицензиях текущего аккаунта нет этой игры."
+    }
+  },
+  "backend.steam.client.incompleteInstallation": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Установка не завершена или не соответствует игре. Проверьте файлы перед запуском."
+    }
+  },
+  "backend.steam.client.installationDirectoryIsFile": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "По пути папки установки уже существует файл."
+    }
+  },
+  "backend.steam.client.installationDirectorySymlink": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Папка установки не должна быть символической ссылкой."
+    }
+  },
+  "backend.steam.client.installationFileSymlink": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Файл установки не должен быть символической ссылкой."
+    }
+  },
+  "backend.steam.client.installationLocked": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Другая установка уже использует эту папку. Дождитесь её завершения и повторите попытку."
+    }
+  },
+  "backend.steam.client.invalidDepotKey": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Steam вернул недействительный ключ депо."
+    }
+  },
+  "backend.steam.client.invalidInstallationLock": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Файл блокировки установки должен быть обычным файлом, а не символической ссылкой."
+    }
+  },
+  "backend.steam.client.noCompatibleDepot": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Нет общедоступного депо, совместимого с этой платформой и языком."
+    }
+  },
+  "backend.steam.client.noContentServer": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Steam не предоставил доступный HTTPS-сервер контента."
+    }
+  },
+  "backend.steam.client.noDepotServer": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Для этого депо нет доступного сервера."
+    }
+  },
+  "backend.steam.client.noPublicManifest": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Для этой игры нельзя загрузить общедоступный манифест."
+    }
+  },
+  "backend.steam.client.sharedManifestMissing": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Отсутствует общедоступный манифест общего депо %@."
+    }
+  },
+  "backend.steam.client.storageFailed": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось записать данные в папку установки. Проверьте свободное место и права доступа."
+    }
+  },
+  "backend.steam.client.unsupportedPlatformOrLanguage": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Платформа или язык не поддерживаются."
+    }
+  },
+  "backend.steam.cm.action.contentRequest": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "запрос контента"
+    }
+  },
+  "backend.steam.cm.action.depot": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "доступ к депо"
+    }
+  },
+  "backend.steam.cm.action.manifest": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "доступ к манифесту"
+    }
+  },
+  "backend.steam.cm.action.metadata": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "доступ к метаданным"
+    }
+  },
+  "backend.steam.cm.action.readLicenses": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "чтение лицензий"
+    }
+  },
+  "backend.steam.cm.action.requestTransport": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "транспорт запроса"
+    }
+  },
+  "backend.steam.cm.action.signIn": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "вход"
+    }
+  },
+  "backend.steam.cm.directory": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось подключиться к каталогу Steam: %@"
+    }
+  },
+  "backend.steam.cm.directoryUnavailable": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Каталог CM недоступен"
+    }
+  },
+  "backend.steam.cm.disconnected": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Подключение к Steam прервано."
+    }
+  },
+  "backend.steam.cm.expectedProtobuf": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "ожидался ответ protobuf (сообщение %@)"
+    }
+  },
+  "backend.steam.cm.gzipTooLarge": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "слишком большой контейнер gzip"
+    }
+  },
+  "backend.steam.cm.incompleteGameList": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "неполный список игр"
+    }
+  },
+  "backend.steam.cm.incompletePackageAccess": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "неполный доступ к приобретённым пакетам"
+    }
+  }
+}
