@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 CATALOG = ROOT / "apps/macos/Obelisk/Resources/Localizable.xcstrings"
-LANGUAGES = ("de", "en", "es", "fr", "it", "ja", "pt-BR", "zh-Hans")
+LANGUAGES = ("de", "en", "es", "fr", "it", "ja", "pt-BR", "ru", "zh-Hans")
 PLACEHOLDER = re.compile(r"%(?:(\d+)\$)?([-+0 #]*\d*(?:\.\d+)?(?:ll|l)?[@diufgs])")
 UI_LITERAL = re.compile(
     r'\b(?:Text|Button|Label|Window|Toggle|Picker|TextField|SecureField|ProgressView|'
@@ -40,6 +40,8 @@ def main():
     for key, entry in entries.items():
         languages = entry["localizations"]
         assert set(LANGUAGES) <= languages.keys(), f"Missing language: {key}"
+        if "variations" in languages["ru"]:
+            assert set(languages["ru"]["variations"]["plural"]) == {"one", "few", "many", "other"}, f"Russian plural mismatch: {key}"
         variants = [value for language in LANGUAGES for value in formats(languages[language])]
         assert all(signature(value) == signature(variants[0]) for value in variants), f"Placeholder mismatch: {key}"
 
