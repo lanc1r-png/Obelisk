@@ -1,0 +1,482 @@
+{
+  "ui.account.add_another": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Добавить ещё один аккаунт"
+    }
+  },
+  "ui.account.name_status": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "%1$@ (%2$@)"
+    }
+  },
+  "ui.account.password": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Пароль"
+    }
+  },
+  "ui.account.remember_me": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Запомнить меня"
+    }
+  },
+  "ui.account.restoring_session": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Восстановление сеанса…"
+    }
+  },
+  "ui.account.retry_saved_session": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Повторить попытку восстановления сеанса"
+    }
+  },
+  "ui.account.sign_in": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Войти"
+    }
+  },
+  "ui.account.sign_out": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Выйти"
+    }
+  },
+  "ui.account.signing_in": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Выполняется вход…"
+    }
+  },
+  "ui.account.signing_out": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Выполняется выход…"
+    }
+  },
+  "ui.account.store": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Аккаунт %1$@"
+    }
+  },
+  "ui.account.store_named": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "%1$@ (%2$@)"
+    }
+  },
+  "ui.epic.account": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Аккаунт Epic"
+    }
+  },
+  "ui.epic.account_sign_in": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Через аккаунт Epic Games"
+    }
+  },
+  "ui.epic.connecting": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Подключение к аккаунту Epic…"
+    }
+  },
+  "ui.epic.library": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Библиотека Epic"
+    }
+  },
+  "ui.epic.other_game_operation": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Выполняется загрузка или проверка другой игры Epic."
+    }
+  },
+  "ui.epic.sign_in": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Войти в Epic Games"
+    }
+  },
+  "ui.epic.sign_in_instructions": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Войдите в аккаунт в окне Epic Games. Вы автоматически вернётесь в библиотеку."
+    }
+  },
+  "ui.epic.sign_in_subtitle": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Найдите игры из своей библиотеки Epic Games."
+    }
+  },
+  "ui.epic.sign_in_title": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Вход в Epic Games"
+    }
+  },
+  "ui.epic.verify_update": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Проверить / обновить"
+    }
+  },
+  "ui.steam.account": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Аккаунт Steam"
+    }
+  },
+  "ui.steam.account_name_accessibility": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Имя аккаунта Steam"
+    }
+  },
+  "ui.steam.account_name_placeholder": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Имя аккаунта Steam"
+    }
+  },
+  "ui.steam.account_sign_in": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Через аккаунт Steam"
+    }
+  },
+  "ui.steam.back_to_sign_in": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Вернуться ко входу"
+    }
+  },
+  "ui.steam.connecting": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Подключение к аккаунту Steam…"
+    }
+  },
+  "ui.steam.finding_files": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Поиск доступных файлов…"
+    }
+  },
+  "ui.steam.guard_code": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Код Steam Guard"
+    }
+  },
+  "ui.steam.guard_device_code_instructions": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Введите код из Steam Guard."
+    }
+  },
+  "ui.steam.guard_device_instructions": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Подтвердите вход в мобильном приложении Steam."
+    }
+  },
+  "ui.steam.guard_email_code_instructions": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Введите код, отправленный на вашу электронную почту."
+    }
+  },
+  "ui.steam.guard_email_instructions": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Подтвердите вход по электронной почте."
+    }
+  },
+  "ui.steam.guard_method": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Способ подтверждения"
+    }
+  },
+  "ui.steam.guard_method_default": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Подтверждение Steam"
+    }
+  },
+  "ui.steam.guard_method_device_code": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Код из приложения Steam"
+    }
+  },
+  "ui.steam.guard_method_email_code": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Код из письма"
+    }
+  },
+  "ui.steam.guard_method_email_confirmation": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Подтверждение по электронной почте"
+    }
+  },
+  "ui.steam.guard_method_notification": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Уведомление в мобильном приложении Steam"
+    }
+  },
+  "ui.steam.guard_preparing": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Подготовка Steam Guard…"
+    }
+  },
+  "ui.steam.guard_title": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Steam Guard"
+    }
+  },
+  "ui.steam.guard_verify_code": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Проверить код"
+    }
+  },
+  "ui.steam.library": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Библиотека Steam"
+    }
+  },
+  "ui.steam.other_game_operation": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Выполняется операция с другой игрой."
+    }
+  },
+  "ui.steam.qr_accessibility": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "QR-код для сканирования мобильным приложением Steam"
+    }
+  },
+  "ui.steam.qr_confirm": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Подтвердите вход в мобильном приложении Steam."
+    }
+  },
+  "ui.steam.qr_instructions": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Отсканируйте этот код мобильным приложением Steam."
+    }
+  },
+  "ui.steam.qr_refresh": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Обновить QR-код"
+    }
+  },
+  "ui.steam.qr_title": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Или через QR-код"
+    }
+  },
+  "ui.steam.sign_in_help": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Нужна помощь со входом?"
+    }
+  },
+  "ui.steam.sign_in_subtitle": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Найдите все свои игры и загрузите их на Mac."
+    }
+  },
+  "ui.steam.sign_in_title": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Вход в Steam"
+    }
+  },
+  "ui.store.epic": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Epic Games"
+    }
+  },
+  "ui.store.steam": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Steam"
+    }
+  },
+  "ui.steam.cloud.title": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Steam Cloud"
+    }
+  },
+  "ui.epic.cloud.title": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Epic Cloud"
+    }
+  },
+  "ui.store.gog": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "GOG"
+    }
+  },
+  "ui.store.xbox": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Xbox"
+    }
+  },
+  "ui.gog.library": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Библиотека GOG"
+    }
+  },
+  "ui.gog.account": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Аккаунт GOG"
+    }
+  },
+  "ui.gog.sign_in_title": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Вход в GOG"
+    }
+  },
+  "ui.gog.sign_in_subtitle": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Найдите игры из своей библиотеки GOG."
+    }
+  },
+  "ui.gog.connecting": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Подключение к аккаунту GOG…"
+    }
+  },
+  "ui.gog.account_sign_in": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Через аккаунт GOG"
+    }
+  },
+  "ui.gog.sign_in_instructions": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Войдите в аккаунт в окне GOG. Вы автоматически вернётесь в библиотеку."
+    }
+  },
+  "ui.gog.sign_in": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Войти в GOG"
+    }
+  },
+  "ui.gog.other_game_operation": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Выполняется загрузка или проверка другой игры GOG."
+    }
+  },
+  "ui.xbox.library": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Библиотека Xbox"
+    }
+  },
+  "ui.xbox.account": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Аккаунт Xbox"
+    }
+  },
+  "ui.xbox.sign_in_title": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Вход в Xbox"
+    }
+  },
+  "ui.xbox.sign_in_subtitle": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Найдите игры для ПК из своей библиотеки Xbox."
+    }
+  },
+  "ui.xbox.connecting": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Подключение к аккаунту Xbox…"
+    }
+  },
+  "ui.xbox.account_sign_in": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Через аккаунт Microsoft"
+    }
+  },
+  "ui.xbox.sign_in_instructions": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Войдите в аккаунт в окне Microsoft. Вы автоматически вернётесь в библиотеку. При первом входе этот Mac будет добавлен в список устройств вашего аккаунта Microsoft на странице account.microsoft.com/devices."
+    }
+  },
+  "ui.xbox.sign_in": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Войти в Xbox"
+    }
+  },
+  "ui.xbox.other_game_operation": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Выполняется загрузка или проверка другой игры Xbox."
+    }
+  },
+  "ui.xbox.access": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Доступ"
+    }
+  },
+  "ui.xbox.access_subscription": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "По вашей подписке"
+    }
+  },
+  "ui.store.openStore": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Магазин %@"
+    }
+  }
+}
