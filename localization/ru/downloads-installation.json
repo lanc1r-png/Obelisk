@@ -1,0 +1,584 @@
+{
+  "model.game.installationBusy": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Эта установка сейчас используется. Повторите попытку после завершения операции."
+    }
+  },
+  "model.game.uninstallFailed": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось удалить игру: %@"
+    }
+  },
+  "model.game.uninstalling": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Удаление…"
+    }
+  },
+  "model.game.unsafeInstallation": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось подтвердить, что эта папка содержит игру, установленную через Obelisk."
+    }
+  },
+  "model.installations.prefixNotRemoved": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Игра удалена, но не удалось удалить её среду Windows."
+    }
+  },
+  "model.downloads.speed_unit_bytes": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "МБ/с"
+    }
+  },
+  "model.downloads.speed_unit_bits": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Мбит/с"
+    }
+  },
+  "ui.transfer.cancel": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Отменить операцию"
+    }
+  },
+  "ui.transfer.cancelling_short": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Отмена…"
+    }
+  },
+  "ui.transfer.checking_updates": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Проверка обновлений"
+    }
+  },
+  "ui.transfer.downloaded_data": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Загружено игровых данных: %1$@"
+    }
+  },
+  "ui.transfer.downloading": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Загрузка"
+    }
+  },
+  "ui.transfer.downloading_short": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Загрузка…"
+    }
+  },
+  "ui.transfer.failed": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось выполнить операцию"
+    }
+  },
+  "ui.transfer.failed_short": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Ошибка"
+    }
+  },
+  "ui.transfer.finishing_short": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Завершение…"
+    }
+  },
+  "ui.transfer.interrupted": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Операция прервана"
+    }
+  },
+  "ui.transfer.no_downloaded_data": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Игровые данные ещё не загружены"
+    }
+  },
+  "ui.transfer.preparing_accessibility": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Подготовка операции"
+    }
+  },
+  "ui.transfer.preparing_short": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Подготовка…"
+    }
+  },
+  "ui.transfer.up_to_date": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Файлы актуальны"
+    }
+  },
+  "ui.transfer.verified_files": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Проверено файлов: %1$@ из %2$@"
+    }
+  },
+  "ui.transfer.verifying_files": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Проверка файлов"
+    }
+  },
+  "ui.transfer.verifying_short": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Проверка…"
+    }
+  },
+  "ui.cloud.working": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Синхронизация сохранений…"
+    }
+  },
+  "ui.cloud.indicator.caption": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Облако"
+    }
+  },
+  "ui.cloud.indicator.help": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Облачные сохранения этой игры"
+    }
+  },
+  "ui.cloud.indicator.syncing": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Синхронизация…"
+    }
+  },
+  "ui.cloud.indicator.pending": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Ещё не отправлено"
+    }
+  },
+  "ui.cloud.indicator.pending_since": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Ещё не отправлено · последняя синхронизация %@"
+    }
+  },
+  "ui.cloud.indicator.conflict": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Требуется разрешить конфликт"
+    }
+  },
+  "ui.cloud.indicator.failed": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Последняя синхронизация не удалась"
+    }
+  },
+  "ui.cloud.indicator.unavailable": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Облако недоступно"
+    }
+  },
+  "ui.cloud.indicator.synced": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Синхронизировано"
+    }
+  },
+  "ui.cloud.indicator.synced_at": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Синхронизировано · %@"
+    }
+  },
+  "ui.cloud.indicator.never": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Синхронизация не выполнялась"
+    }
+  },
+  "ui.cloud.date.just_now": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "только что"
+    }
+  },
+  "ui.cloud.sync_now": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Синхронизировать сейчас"
+    }
+  },
+  "ui.cloud.choose_local": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Использовать локальную версию"
+    }
+  },
+  "ui.cloud.choose_cloud": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Использовать облачную версию"
+    }
+  },
+  "ui.cloud.launch_anyway": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Всё равно запустить"
+    }
+  },
+  "ui.cloud.sync_short": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Облачная синхронизация"
+    }
+  },
+  "model.game.update": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Обновить"
+    }
+  },
+  "model.game.verifying": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Проверка…"
+    }
+  },
+  "model.game.resume": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Возобновить"
+    }
+  },
+  "model.game.download": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Загрузить"
+    }
+  },
+  "model.game.downloadDirectoryFailed": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось создать папку загрузок: %@"
+    }
+  },
+  "model.game.queued": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "В очереди"
+    }
+  },
+  "ui.downloads.title": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Загрузки"
+    }
+  },
+  "ui.downloads.open": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Показать загрузки"
+    }
+  },
+  "ui.downloads.speed": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "%@/с"
+    }
+  },
+  "ui.downloads.speed_bits": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "%@ Мбит/с"
+    }
+  },
+  "ui.downloads.kind_install": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Установка"
+    }
+  },
+  "ui.downloads.kind_update": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Обновление"
+    }
+  },
+  "ui.downloads.kind_repair": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Проверка"
+    }
+  },
+  "ui.downloads.before_launch": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Перед запуском"
+    }
+  },
+  "ui.downloads.waiting_for_game": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Ожидает завершения игры"
+    }
+  },
+  "ui.downloads.paused": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Приостановлено"
+    }
+  },
+  "ui.downloads.waiting_count": {
+    "variations": {
+      "plural": {
+        "one": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld в очереди"
+          }
+        },
+        "few": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld в очереди"
+          }
+        },
+        "many": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld в очереди"
+          }
+        },
+        "other": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld в очереди"
+          }
+        }
+      }
+    }
+  },
+  "ui.downloads.count": {
+    "variations": {
+      "plural": {
+        "one": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld загрузка"
+          }
+        },
+        "few": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld загрузки"
+          }
+        },
+        "many": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld загрузок"
+          }
+        },
+        "other": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld загрузки"
+          }
+        }
+      }
+    }
+  },
+  "ui.downloads.empty_short": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Нет активных операций"
+    }
+  },
+  "ui.downloads.up_next": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Следующие в очереди"
+    }
+  },
+  "ui.downloads.held": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Автоматические обновления ожидают завершения игры."
+    }
+  },
+  "ui.downloads.empty": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Нет загрузок"
+    }
+  },
+  "ui.downloads.empty_message": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Здесь отображаются игры, которые вы устанавливаете, обновляете или проверяете."
+    }
+  },
+  "ui.downloads.speed_title": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Скорость загрузки"
+    }
+  },
+  "ui.downloads.peak": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Пиковая скорость"
+    }
+  },
+  "ui.downloads.downloaded": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Загружено"
+    }
+  },
+  "ui.downloads.speed_waiting": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Скорость появится после начала передачи данных."
+    }
+  },
+  "ui.downloads.show_game": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Показать игру"
+    }
+  },
+  "ui.downloads.pause": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Приостановить"
+    }
+  },
+  "ui.downloads.resume": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Возобновить"
+    }
+  },
+  "ui.downloads.remove": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Удалить из очереди"
+    }
+  },
+  "ui.downloads.move_to_top": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Переместить в начало"
+    }
+  },
+  "ui.downloads.automatic": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Автоматически"
+    }
+  },
+  "model.game.moveFailed": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось переместить игру: %@"
+    }
+  },
+  "model.game.gamesFolderUnavailable": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Диск с папкой игр не подключён: %@. Подключите его или выберите другую папку в настройках."
+    }
+  },
+  "model.installations.moveOccupied": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "В папке игр уже существует папка с таким именем."
+    }
+  },
+  "model.installations.moveNoSpace": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "На диске с папкой игр нет свободного места."
+    }
+  },
+  "model.installations.moveRecordsNotUpdated": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Игра перемещена, но не удалось обновить расположение её облачных сохранений."
+    }
+  },
+  "model.installations.originalNotRemoved": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Игра перемещена, но некоторые файлы не удалось удалить из прежней папки."
+    }
+  },
+  "model.gamesFolder.missing": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Эта папка больше не существует."
+    }
+  },
+  "model.gamesFolder.inside": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Выберите папку за пределами собственных папок %1$@ и папок ваших игр."
+    }
+  },
+  "model.gamesFolder.refused": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Эту папку нельзя использовать для хранения игр."
+    }
+  },
+  "model.gamesFolder.failed": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось изменить папку игр: %@"
+    }
+  },
+  "ui.transfer.moving": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Перемещение"
+    }
+  },
+  "ui.transfer.moving_short": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Перемещение…"
+    }
+  },
+  "ui.transfer.moved_files": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Перемещено файлов: %1$@ из %2$@"
+    }
+  },
+  "ui.downloads.kind_move": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Перемещение"
+    }
+  }
+}
