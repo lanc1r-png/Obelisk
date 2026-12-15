@@ -23,3 +23,11 @@
 8. [ ] Проверить запуск игр и синхронизацию upstream.
 
 Статус: исходный код приложения не изменён; сборка и тесты не запускались. Не считать перевод завершённым до проверки всех ключей и сборки. Не публиковать секреты или ключи подписи. Документацию upstream не заменять.
+
+## Progress — 2026-12-15
+
+- Original app built and launched successfully on the user's Mac (user-reported); Rust and Protobuf setup issues resolved.
+- Russian fragments: settings (65), library/home/game (104), stores/accounts (80). Total: 249 of 1099 keys.
+- Added `localization/ru/stores-accounts.json`; format placeholders and overlap checked.
+- Next: audit related model keys, then downloads and installation.
+- Catalog integration, full validation and visual testing remain pending.
