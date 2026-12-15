@@ -58,3 +58,9 @@
 - Added `backend-epic.json` (49 keys) and `backend-gog-xbox.json` (75 keys).
 - Checked format placeholders and overlap with previous fragments. Total: 794/1099 keys (72.2%).
 - Remaining: Steam backend and other model/backend/app keys (305 keys). Full integration and runtime testing pending.
+
+### Steam backend — parts 1 and 2
+
+- Added `backend-steam-1.json` (65 keys) and `backend-steam-2.json` (60 keys).
+- Translated authentication, runtime, installation, CM protocol and content delivery messages. Checked format placeholders and overlap.
+- Total: 919/1099 keys (83.6%). Remaining Steam keys: 93; other keys: 87. Integration and runtime testing pending.
