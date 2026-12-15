@@ -1,0 +1,452 @@
+{
+  "backend.gog.network": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось подключиться к GOG. Повторите попытку после восстановления подключения."
+    }
+  },
+  "backend.gog.unauthorized": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Срок действия сеанса GOG истёк. Войдите снова."
+    }
+  },
+  "backend.gog.invalid_code": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Код GOG недействителен или просрочен. Откройте страницу входа снова."
+    }
+  },
+  "backend.gog.invalid_response": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "GOG вернула неожиданный ответ."
+    }
+  },
+  "backend.gog.cancelled": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Загрузка остановлена"
+    }
+  },
+  "backend.gog.storage": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось записать файлы игры"
+    }
+  },
+  "backend.gog.download_in_progress": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Загрузка из GOG уже выполняется"
+    }
+  },
+  "backend.gog.unsafe_path": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Небезопасный путь к файлу в манифесте игры"
+    }
+  },
+  "backend.gog.integrity": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось проверить целостность файлов игры"
+    }
+  },
+  "backend.gog.content_http": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Сервер контента отклонил запрос"
+    }
+  },
+  "backend.gog.no_build": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "В GOG пока нет сборки этой игры, которую Obelisk может установить."
+    }
+  },
+  "backend.gog.rate_limited": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "GOG получает слишком много запросов. Повторите попытку через несколько минут."
+    }
+  },
+  "backend.gog.forbidden": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "GOG отказала в доступе. Проверьте свой аккаунт на сайте GOG."
+    }
+  },
+  "backend.gog.http": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "GOG не может обработать этот запрос (HTTP %@)."
+    }
+  },
+  "backend.gog.choose_existing_folder": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Выберите существующую папку установки для возобновления загрузки"
+    }
+  },
+  "backend.gog.game_not_owned": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Этой игры нет в вашей библиотеке GOG"
+    }
+  },
+  "backend.gog.session": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось запустить сеанс игры GOG. Повторите попытку."
+    }
+  },
+  "backend.gog.busy": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Игра GOG уже запущена."
+    }
+  },
+  "backend.gog.unsupported": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Эту установку игры GOG нельзя запустить на данном Mac."
+    }
+  },
+  "backend.gog.invalidSession": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Подключите аккаунт GOG повторно, прежде чем продолжить."
+    }
+  },
+  "backend.gog.launch.incompleteInstallation": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Установка не завершена. Загрузите или проверьте игру перед запуском."
+    }
+  },
+  "backend.gog.launch.noPlayTask": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "GOG не указала способ запуска этой игры. Проверьте файлы игры."
+    }
+  },
+  "backend.gog.launch.directoryMissing": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось найти папку установки игры."
+    }
+  },
+  "backend.gog.launch.directoryUnreadable": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось прочитать папку установки игры."
+    }
+  },
+  "backend.gog.launch.executableMissing": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "GOG не указала файл для запуска."
+    }
+  },
+  "backend.gog.launch.fileMissing": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось найти файл или папку для запуска. Проверьте файлы игры."
+    }
+  },
+  "backend.gog.launch.incompleteEscape": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Аргументы GOG заканчиваются незавершённой управляющей последовательностью."
+    }
+  },
+  "backend.gog.launch.invalidApplication": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Приложение игры для macOS недействительно. Проверьте файлы."
+    }
+  },
+  "backend.gog.launch.invalidArguments": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Аргументы запуска, предоставленные GOG, недействительны."
+    }
+  },
+  "backend.gog.launch.invalidPath": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "GOG предоставила абсолютный или недопустимый путь запуска."
+    }
+  },
+  "backend.gog.launch.invalidUtf8Path": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Путь установки игры не является допустимым текстом UTF-8."
+    }
+  },
+  "backend.gog.launch.invalidWorkingDirectory": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Рабочая папка игры недействительна. Проверьте файлы."
+    }
+  },
+  "backend.gog.launch.linkOutsideGame": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Ссылка игры указывает за пределы папки установки."
+    }
+  },
+  "backend.gog.launch.notExecutable": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Файл запуска, предоставленный GOG, не является исполняемым."
+    }
+  },
+  "backend.gog.launch.pathOutsideGame": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Путь запуска указывает за пределы папки игры."
+    }
+  },
+  "backend.gog.launch.unclosedQuotes": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Аргументы GOG содержат незакрытые кавычки."
+    }
+  },
+  "backend.gog.launch.windowsExecutable": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Файл запуска, предоставленный GOG, является программой Windows."
+    }
+  },
+  "backend.xbox.network": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось подключиться к Xbox. Повторите попытку после восстановления подключения."
+    }
+  },
+  "backend.xbox.unauthorized": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Срок действия сеанса Xbox истёк. Войдите снова."
+    }
+  },
+  "backend.xbox.invalid_response": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Xbox вернул неожиданный ответ."
+    }
+  },
+  "backend.xbox.cancelled": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Загрузка остановлена"
+    }
+  },
+  "backend.xbox.storage": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось записать файлы игры"
+    }
+  },
+  "backend.xbox.download_in_progress": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Загрузка из Xbox уже выполняется"
+    }
+  },
+  "backend.xbox.unsafe_path": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Небезопасный путь к файлу в пакете игры"
+    }
+  },
+  "backend.xbox.integrity": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось проверить целостность файлов игры"
+    }
+  },
+  "backend.xbox.content_http": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Сервер контента отклонил запрос"
+    }
+  },
+  "backend.xbox.http": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Xbox не может обработать этот запрос (HTTP %@)."
+    }
+  },
+  "backend.xbox.no_build": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "В Xbox пока нет сборки этой игры, которую Obelisk может установить."
+    }
+  },
+  "backend.xbox.not_entitled": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "У вашего аккаунта нет лицензии на эту игру. Вы не приобрели её, либо ваша подписка закончилась или больше не включает эту игру."
+    }
+  },
+  "backend.xbox.sign_in_refused": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Microsoft отклонила попытку входа. Попробуйте войти снова."
+    }
+  },
+  "backend.xbox.upstream": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Xbox вернул ответ, который Obelisk пока не может прочитать."
+    }
+  },
+  "backend.xbox.choose_existing_folder": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Выберите существующую папку установки для возобновления загрузки"
+    }
+  },
+  "backend.xbox.session": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось запустить сеанс игры Xbox. Повторите попытку."
+    }
+  },
+  "backend.xbox.busy": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Игра Xbox уже запущена."
+    }
+  },
+  "backend.xbox.unsupported": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Эту установку игры Xbox нельзя запустить на данном Mac."
+    }
+  },
+  "backend.xbox.invalidSession": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Подключите аккаунт Xbox повторно, прежде чем продолжить."
+    }
+  },
+  "backend.xbox.voile_outdated": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Эта версия движка Voile пока не запускает игры Xbox. Обновите Voile, затем запустите игру снова."
+    }
+  },
+  "backend.xbox.launch.incompleteInstallation": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Установка не завершена. Загрузите или проверьте игру перед запуском."
+    }
+  },
+  "backend.xbox.launch.launchInfoMissing": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "В файлах игры не указано, как её запускать. Проверьте файлы игры."
+    }
+  },
+  "backend.xbox.launch.launchInfoInvalid": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось прочитать конфигурацию запуска игры. Проверьте файлы игры."
+    }
+  },
+  "backend.xbox.launch.directoryMissing": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось найти папку установки игры."
+    }
+  },
+  "backend.xbox.launch.directoryUnreadable": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось прочитать папку установки игры."
+    }
+  },
+  "backend.xbox.launch.executableMissing": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "В игре не указана программа для ПК, которую нужно запустить."
+    }
+  },
+  "backend.xbox.launch.fileMissing": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось найти файл или папку для запуска. Проверьте файлы игры."
+    }
+  },
+  "backend.xbox.launch.incompleteEscape": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Аргументы Xbox заканчиваются незавершённой управляющей последовательностью."
+    }
+  },
+  "backend.xbox.launch.invalidApplication": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Приложение игры для macOS недействительно. Проверьте файлы."
+    }
+  },
+  "backend.xbox.launch.invalidArguments": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Аргументы запуска, предоставленные Xbox, недействительны."
+    }
+  },
+  "backend.xbox.launch.invalidPath": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Xbox предоставил абсолютный или недопустимый путь запуска."
+    }
+  },
+  "backend.xbox.launch.invalidUtf8Path": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Путь установки игры не является допустимым текстом UTF-8."
+    }
+  },
+  "backend.xbox.launch.invalidWorkingDirectory": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Рабочая папка игры недействительна. Проверьте файлы."
+    }
+  },
+  "backend.xbox.launch.linkOutsideGame": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Ссылка игры указывает за пределы папки установки."
+    }
+  },
+  "backend.xbox.launch.notExecutable": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Файл запуска, предоставленный Xbox, не является исполняемым."
+    }
+  },
+  "backend.xbox.launch.pathOutsideGame": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Путь запуска указывает за пределы папки игры."
+    }
+  },
+  "backend.xbox.launch.unclosedQuotes": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Аргументы Xbox содержат незакрытые кавычки."
+    }
+  },
+  "backend.xbox.launch.windowsExecutable": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Файл запуска, предоставленный Xbox, является программой Windows."
+    }
+  }
+}
