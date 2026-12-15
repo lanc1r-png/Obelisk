@@ -1,0 +1,362 @@
+{
+  "backend.steam.cm.invalidCdnHost": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "недопустимое имя сервера CDN"
+    }
+  },
+  "backend.steam.cm.invalidDepotKey": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "недействительный ключ депо"
+    }
+  },
+  "backend.steam.cm.invalidEnvelope": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "обрезанный или слишком большой контейнер CM"
+    }
+  },
+  "backend.steam.cm.invalidGzipSize": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "недопустимый размер gzip CM"
+    }
+  },
+  "backend.steam.cm.invalidLegacyHeader": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "недопустимый заголовок устаревшего протокола CM (сообщение %@)"
+    }
+  },
+  "backend.steam.cm.invalidSession": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "недействительный сеанс или данные для входа"
+    }
+  },
+  "backend.steam.cm.missingApp": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Отсутствуют метаданные приложения Steam %@."
+    }
+  },
+  "backend.steam.cm.missingHeader": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "отсутствует заголовок CM"
+    }
+  },
+  "backend.steam.cm.missingSessionId": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "отсутствует идентификатор сеанса"
+    }
+  },
+  "backend.steam.cm.missingSteamId": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "отсутствует SteamID сеанса"
+    }
+  },
+  "backend.steam.cm.missingType": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "отсутствует тип CM"
+    }
+  },
+  "backend.steam.cm.noContentServer": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Steam не предоставил совместимый HTTPS-сервер контента."
+    }
+  },
+  "backend.steam.cm.packagesUnavailable": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "некоторые приобретённые пакеты недоступны"
+    }
+  },
+  "backend.steam.cm.picsBatchTooLarge": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "слишком большой пакет PICS"
+    }
+  },
+  "backend.steam.cm.protocol": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Недействительный ответ Steam: %@"
+    }
+  },
+  "backend.steam.cm.rejected": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Steam отклонил операцию «%1$@» (результат %2$@)."
+    }
+  },
+  "backend.steam.cm.requestIdsExhausted": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "идентификаторы запросов исчерпаны"
+    }
+  },
+  "backend.steam.cm.timeout": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Steam не ответил вовремя."
+    }
+  },
+  "backend.steam.cm.tooManyPendingResponses": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "слишком много ожидающих ответов CM"
+    }
+  },
+  "backend.steam.cm.tooManyPicsFragments": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "слишком много фрагментированных ответов PICS"
+    }
+  },
+  "backend.steam.cm.truncatedHeader": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "обрезанный заголовок CM"
+    }
+  },
+  "backend.steam.cm.truncatedLegacyHeader": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "обрезанный заголовок устаревшего протокола CM (сообщение %@)"
+    }
+  },
+  "backend.steam.cm.truncatedLegacyLogon": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "обрезанный ответ устаревшего протокола входа"
+    }
+  },
+  "backend.steam.cm.truncatedSubmessage": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "обрезанное вложенное сообщение CM"
+    }
+  },
+  "backend.steam.cm.unexpectedAppId": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "неожиданный идентификатор приложения PICS"
+    }
+  },
+  "backend.steam.cm.unexpectedSteamId": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "неожиданный SteamID сеанса"
+    }
+  },
+  "backend.steam.cm.unreadableGzip": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "нечитаемое содержимое gzip CM"
+    }
+  },
+  "backend.steam.cm.unreadableProtobuf": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "нечитаемое сообщение protobuf"
+    }
+  },
+  "backend.steam.cm.unsupportedLegacyLogon": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "неподдерживаемый ответ устаревшего протокола входа (сообщение 751)"
+    }
+  },
+  "backend.steam.content.assembledHashMismatch": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Контрольная сумма собранного файла неверна."
+    }
+  },
+  "backend.steam.content.cancelled": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Загрузка отменена."
+    }
+  },
+  "backend.steam.content.cdnResponseTooLarge": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Ответ CDN слишком велик."
+    }
+  },
+  "backend.steam.content.chunkDecryptionInterrupted": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Расшифровка блока прервана."
+    }
+  },
+  "backend.steam.content.chunkDownloadInterrupted": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Загрузка блоков прервана."
+    }
+  },
+  "backend.steam.content.conflictingPaths": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Манифест содержит конфликтующие пути."
+    }
+  },
+  "backend.steam.content.directoryContainsData": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Запись каталога содержит данные."
+    }
+  },
+  "backend.steam.content.diskInstallationInterrupted": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Установка на диск прервана."
+    }
+  },
+  "backend.steam.content.fetchingManifest": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Получение манифеста…"
+    }
+  },
+  "backend.steam.content.fileUsedAsDirectory": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Файл из манифеста также используется как каталог."
+    }
+  },
+  "backend.steam.content.http": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Сервер контента Steam вернул HTTP %@."
+    }
+  },
+  "backend.steam.content.invalid": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Недействительный контент Steam: %@"
+    }
+  },
+  "backend.steam.content.invalidCdnAddress": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Недопустимый адрес CDN."
+    }
+  },
+  "backend.steam.content.invalidChunkLayout": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Недопустимая структура блоков."
+    }
+  },
+  "backend.steam.content.invalidChunkSize": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Недопустимый размер блока."
+    }
+  },
+  "backend.steam.content.invalidDepotSize": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Недопустимый общий размер депо."
+    }
+  },
+  "backend.steam.content.invalidFileChecksum": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Контрольная сумма файла отсутствует или недействительна."
+    }
+  },
+  "backend.steam.content.io": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Ошибка доступа к папке загрузки: %@"
+    }
+  },
+  "backend.steam.content.locked": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Другая установка уже использует эту папку."
+    }
+  },
+  "backend.steam.content.manifestDepotMismatch": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Манифест не соответствует запрошенному депо."
+    }
+  },
+  "backend.steam.content.manifestParseInterrupted": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Разбор манифеста прерван."
+    }
+  },
+  "backend.steam.content.manifestReadInterrupted": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Чтение локального манифеста прервано."
+    }
+  },
+  "backend.steam.content.missingChunks": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Блоки отсутствуют или выходят за пределы размера файла."
+    }
+  },
+  "backend.steam.content.network": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Сервер контента Steam не отвечает."
+    }
+  },
+  "backend.steam.content.noSampleFile": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "В этом депо нет тестового файла размером менее 8 МиБ."
+    }
+  },
+  "backend.steam.content.sampleHashMismatch": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Контрольная сумма тестового файла неверна."
+    }
+  },
+  "backend.steam.content.tooManyFiles": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Манифест содержит слишком много файлов."
+    }
+  },
+  "backend.steam.content.unsafePath": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Небезопасный путь загрузки: %@"
+    }
+  },
+  "backend.steam.content.unsupportedSymlink": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Это депо содержит неподдерживаемую символическую ссылку: %@"
+    }
+  },
+  "backend.steam.format.chunkTooLarge": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Блок слишком велик."
+    }
+  },
+  "backend.steam.format.decompressedDataTooLarge": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Распакованные данные слишком велики."
+    }
+  }
+}
