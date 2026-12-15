@@ -1,0 +1,440 @@
+{
+  "ui.settings.appearance": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Внешний вид"
+    }
+  },
+  "ui.settings.games": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Игры"
+    }
+  },
+  "ui.settings.update_automatically": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Обновлять игры автоматически"
+    }
+  },
+  "ui.settings.update_automatically_description": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Загружает обновления сразу после их выхода, по одной игре за раз. Обновления приостанавливаются во время игры независимо от магазина и возобновляются после её закрытия. Если функция отключена, игра обновляется при запуске."
+    }
+  },
+  "ui.settings.share_performance": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Делиться данными о производительности игр"
+    }
+  },
+  "ui.settings.share_performance_description": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "После закрытия игры отправляет на getobelisk.app данные о частоте кадров, завершении игры и чипе вашего Mac. На сайте можно узнать, как игры работают на разных Mac. Эти данные не позволяют установить вашу личность."
+    }
+  },
+  "ui.settings.downloads": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Настройки загрузок"
+    }
+  },
+  "ui.settings.downloads_description": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Ограничения загрузок действуют сразу для всех магазинов. Здесь также можно выбрать единицы измерения скорости. Мбит/с — мегабиты в секунду."
+    }
+  },
+  "ui.settings.download_speed_limit": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Ограничение скорости загрузки"
+    }
+  },
+  "ui.settings.download_speed_limit_unlimited": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Без ограничений"
+    }
+  },
+  "ui.settings.download_speed_unit": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Единицы измерения скорости загрузки"
+    }
+  },
+  "ui.settings.open_store": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Открыть %1$@"
+    }
+  },
+  "ui.settings.stores": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Магазины"
+    }
+  },
+  "ui.settings.theme": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Тема"
+    }
+  },
+  "ui.settings.title": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Настройки"
+    }
+  },
+  "ui.settings.version": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Версия %1$@"
+    }
+  },
+  "ui.settings.key_shift": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "⇧ Shift"
+    }
+  },
+  "ui.settings.key_tab": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "⇥ Tab"
+    }
+  },
+  "ui.settings.library_folder": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Папка библиотеки"
+    }
+  },
+  "ui.settings.library_folder_description": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "%1$@ хранит здесь сохранения, среды выполнения и окружения Windows-игр на этом Mac."
+    }
+  },
+  "ui.settings.open": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Открыть"
+    }
+  },
+  "ui.settings.overlay": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Внутриигровой оверлей"
+    }
+  },
+  "ui.settings.overlay_description": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Во время игры откройте оверлей %1$@, чтобы просматривать список друзей и достижения, не выходя из игры."
+    }
+  },
+  "ui.settings.overlay_shortcut": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Shift-Tab"
+    }
+  },
+  "ui.settings.overlay_shortcut_help": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Нажмите здесь, затем введите новое сочетание клавиш. Escape отменяет изменение, Delete восстанавливает Shift-Tab."
+    }
+  },
+  "ui.settings.overlay_shortcut_recording": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Нажмите сочетание клавиш…"
+    }
+  },
+  "ui.settings.show_in_finder": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Показать в Finder"
+    }
+  },
+  "ui.settings.storage": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Хранилище"
+    }
+  },
+  "ui.settings.language": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Язык"
+    }
+  },
+  "ui.settings.language_system": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Системный"
+    }
+  },
+  "ui.settings.language_restart_title": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Перезапустите приложение для смены языка"
+    }
+  },
+  "ui.settings.language_restart": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "После перезапуска %1$@ переключится на язык «%2$@»."
+    }
+  },
+  "ui.settings.restart": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Перезапустить"
+    }
+  },
+  "ui.settings.help": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Помощь"
+    }
+  },
+  "ui.settings.report_bug": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Сообщить об ошибке"
+    }
+  },
+  "ui.settings.report_bug_description": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Расскажите разработчикам, что пошло не так. С вашего согласия можно приложить журналы %@."
+    }
+  },
+  "ui.settings.report": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Сообщить…"
+    }
+  },
+  "ui.settings.request_feature": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Предложить функцию"
+    }
+  },
+  "ui.settings.request_feature_description": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Поделитесь идеей на GitHub. %@ откроет форму для вас."
+    }
+  },
+  "ui.settings.suggest": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Предложить…"
+    }
+  },
+  "ui.settings.updates": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Обновления"
+    }
+  },
+  "ui.settings.install_updates": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Обновлять %@ автоматически"
+    }
+  },
+  "ui.settings.install_updates_description": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Загружает новые версии %1$@ в фоновом режиме и устанавливает их при выходе. Если функция отключена, %1$@ запрашивает разрешение перед загрузкой."
+    }
+  },
+  "ui.settings.beta_releases": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Бета-версии"
+    }
+  },
+  "ui.settings.beta_releases_description": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Получайте новые бета-версии %1$@ и Voile сразу после выхода. Они ещё не прошли проверку и могут содержать ошибки. Если обнаружите ошибку, сообщите о ней. Отключите эту функцию, чтобы вернуться к стабильным версиям."
+    }
+  },
+  "ui.settings.release_return_title": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Возврат к %1$@ %2$@"
+    }
+  },
+  "ui.settings.release_return": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "%@ восстановит последнюю стабильную версию при выходе или сразу после перезапуска."
+    }
+  },
+  "ui.settings.release_return_unwritable": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "%1$@ не может заменить себя в текущей папке. Скачайте версию %2$@ и замените ею текущую."
+    }
+  },
+  "ui.settings.version_description": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "%@ проверяет наличие новой версии раз в день."
+    }
+  },
+  "ui.settings.check_updates": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Проверить сейчас"
+    }
+  },
+  "ui.settings.games_folder": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Папка игр"
+    }
+  },
+  "ui.settings.games_folder_description": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "%1$@ устанавливает игры в эту папку."
+    }
+  },
+  "ui.settings.games_folder_change": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Изменить…"
+    }
+  },
+  "ui.settings.games_folder_choose": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Выбрать другую папку…"
+    }
+  },
+  "ui.settings.games_folder_back": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Перенести обратно на этот Mac"
+    }
+  },
+  "ui.settings.games_folder_pick": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Выберите папку для установки игр в %1$@ — например, на внешнем диске."
+    }
+  },
+  "ui.settings.games_folder_pick_confirm": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Выбрать"
+    }
+  },
+  "ui.settings.games_folder_failed": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось использовать эту папку"
+    }
+  },
+  "ui.settings.games_moving": {
+    "variations": {
+      "plural": {
+        "one": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Перемещается %lld игра"
+          }
+        },
+        "few": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Перемещаются %lld игры"
+          }
+        },
+        "many": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Перемещается %lld игр"
+          }
+        },
+        "other": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Перемещается %lld игры"
+          }
+        }
+      }
+    }
+  },
+  "ui.settings.games_moving_description": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Игры перемещаются по одной в разделе «Загрузки». Во время перемещения игра недоступна."
+    }
+  },
+  "ui.settings.games_moving_show": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Показать"
+    }
+  },
+  "ui.settings.games_outside": {
+    "variations": {
+      "plural": {
+        "one": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld игра находится вне папки игр"
+          }
+        },
+        "few": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld игры находятся вне папки игр"
+          }
+        },
+        "many": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld игр находятся вне папки игр"
+          }
+        },
+        "other": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld игры находятся вне папки игр"
+          }
+        }
+      }
+    }
+  },
+  "ui.settings.games_outside_description": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Игры вне этой папки по-прежнему можно запускать из их текущего расположения."
+    }
+  },
+  "ui.settings.games_outside_move": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Переместить"
+    }
+  },
+  "ui.settings.games_folder_disconnected": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Диск не подключён. Игры на нём отображаются как неустановленные до повторного подключения."
+    }
+  }
+}
