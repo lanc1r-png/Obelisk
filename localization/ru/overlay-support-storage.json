@@ -1,0 +1,536 @@
+{
+  "ui.overlay.title": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Внутриигровой оверлей"
+    }
+  },
+  "ui.overlay.unknownGame": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Игра запущена"
+    }
+  },
+  "ui.overlay.playingFor": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Время в игре: %@"
+    }
+  },
+  "ui.overlay.closeHint": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Shift+Tab — закрыть"
+    }
+  },
+  "ui.overlay.closeHint_keys": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "%1$@ — закрыть"
+    }
+  },
+  "ui.overlay.close": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Закрыть оверлей"
+    }
+  },
+  "ui.overlay.storePage": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Страница в магазине"
+    }
+  },
+  "ui.overlay.library": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Открыть библиотеку"
+    }
+  },
+  "ui.overlay.back": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Назад"
+    }
+  },
+  "ui.overlay.web.reload": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Перезагрузить"
+    }
+  },
+  "ui.overlay.web.openInBrowser": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Открыть в браузере"
+    }
+  },
+  "ui.overlay.invites.title": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Приглашения"
+    }
+  },
+  "ui.overlay.invites.someone": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Друг из Steam"
+    }
+  },
+  "ui.overlay.invites.subtitle": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Приглашает сыграть в %1$@ · %2$@"
+    }
+  },
+  "ui.overlay.invites.join": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Присоединиться"
+    }
+  },
+  "ui.overlay.invites.joinNamed": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Присоединиться к игре %@"
+    }
+  },
+  "ui.overlay.invites.dismiss": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Отклонить"
+    }
+  },
+  "ui.overlay.invites.dismissNamed": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Отклонить приглашение от %@"
+    }
+  },
+  "ui.overlay.invites.toast": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "%1$@ приглашает вас сыграть в %2$@"
+    }
+  },
+  "ui.overlay.invites.toastHint": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Shift+Tab — ответить"
+    }
+  },
+  "ui.overlay.invites.toastHint_keys": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "%1$@ — ответить"
+    }
+  },
+  "ui.invites.joinGame": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Присоединиться к игре"
+    }
+  },
+  "ui.invites.notification": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Приглашает сыграть в %@"
+    }
+  },
+  "ui.invites.notificationUnknown": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Приглашает сыграть"
+    }
+  },
+  "ui.invites.notInstalled": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Установите игру, чтобы присоединиться."
+    }
+  },
+  "ui.invites.unavailable": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Вы сможете присоединиться, когда другие игры не будут запущены или запускаться."
+    }
+  },
+  "ui.invites.expired": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Срок действия приглашения истёк."
+    }
+  },
+  "ui.invites.unknownGame": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Игра Steam"
+    }
+  },
+  "ui.overlay.purchase.title": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Подтвердить эту покупку?"
+    }
+  },
+  "ui.overlay.purchase.message": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "%@ запрашивает у Steam подтверждение внутриигровой покупки."
+    }
+  },
+  "ui.overlay.purchase.charge": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Obelisk не может показать цену: проверьте предложение в игре. Если вы подтвердите покупку, Steam спишет средства с кошелька Steam или выбранного способа оплаты согласно условиям предложения в игре."
+    }
+  },
+  "ui.overlay.purchase.order": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Заказ %@"
+    }
+  },
+  "ui.overlay.purchase.approve": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Подтвердить"
+    }
+  },
+  "ui.overlay.purchase.deny": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Отклонить"
+    }
+  },
+  "ui.report.app_title": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Сообщить об ошибке в %@"
+    }
+  },
+  "ui.report.game_title": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Сообщить о проблеме с %@"
+    }
+  },
+  "ui.report.message": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Расскажите, что пошло не так. Отчёт будет отправлен разработчикам %@."
+    }
+  },
+  "ui.report.description": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Что произошло?"
+    }
+  },
+  "ui.report.contact": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Контактные данные (необязательно)"
+    }
+  },
+  "ui.report.contact_prompt": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Имя в Discord или электронная почта, если хотите получить ответ"
+    }
+  },
+  "ui.report.attach_logs": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Прикрепить журналы"
+    }
+  },
+  "ui.report.unified_log": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Журнал %@ за последний час"
+    }
+  },
+  "ui.report.privacy": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Отчёт содержит сведения о чипе и модели Mac, а также версии macOS, %@ и Voile. Ваше имя пользователя удаляется из журналов."
+    }
+  },
+  "ui.report.failed": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось отправить отчёт. Проверьте подключение и повторите попытку."
+    }
+  },
+  "ui.report.send": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Отправить"
+    }
+  },
+  "ui.report.sent": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Отчёт отправлен"
+    }
+  },
+  "ui.report.sent_message": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Сохраните этот код. Сообщите его в Discord или по электронной почте, чтобы мы могли найти ваш отчёт."
+    }
+  },
+  "ui.report.copy": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Скопировать"
+    }
+  },
+  "ui.report.copied": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Скопировано"
+    }
+  },
+  "ui.report.done": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Готово"
+    }
+  },
+  "ui.report.open_issue": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Создать обращение на GitHub"
+    }
+  },
+  "ui.report.open_issue_help": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Открывает форму сообщения об ошибке на GitHub с заполненным отчётом. Обращение общедоступно, но журналы и контактные данные остаются закрытыми."
+    }
+  },
+  "ui.report.too_many": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Из вашей сети отправлено слишком много отчётов. Повторите попытку через несколько минут."
+    }
+  },
+  "ui.games_folder.title_move": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Переместить игры в «%1$@»?"
+    }
+  },
+  "ui.games_folder.title_install": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Устанавливать игры в «%1$@»?"
+    }
+  },
+  "ui.games_folder.title_mac": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Переместить игры обратно на этот Mac?"
+    }
+  },
+  "ui.games_folder.moves": {
+    "variations": {
+      "plural": {
+        "one": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld установленная игра будет перемещена через раздел «Загрузки». Во время перемещения игра недоступна, остальные игры можно запускать."
+          }
+        },
+        "few": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld установленные игры будут перемещены по очереди через раздел «Загрузки». Во время перемещения конкретная игра недоступна, остальные игры можно запускать."
+          }
+        },
+        "many": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld установленных игр будут перемещены по очереди через раздел «Загрузки». Во время перемещения конкретная игра недоступна, остальные игры можно запускать."
+          }
+        },
+        "other": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Установленные игры (%lld) будут перемещены по очереди через раздел «Загрузки». Во время перемещения конкретная игра недоступна, остальные игры можно запускать."
+          }
+        }
+      }
+    }
+  },
+  "ui.games_folder.space": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "%1$@ для копирования · %2$@ доступно на диске"
+    }
+  },
+  "ui.games_folder.installs": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Теперь %1$@ будет устанавливать игры туда."
+    }
+  },
+  "ui.games_folder.stays": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "%1$@ сохранит ваши сохранения и среды игр Windows на этом Mac."
+    }
+  },
+  "ui.games_folder.read_only": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "«%1$@» доступен только для чтения: выберите папку на другом диске."
+    }
+  },
+  "ui.games_folder.no_space": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Недостаточно места на «%1$@»: требуется %2$@, доступно %3$@."
+    }
+  },
+  "ui.games_folder.format": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "«%1$@» имеет файловую систему %2$@. На этот диск можно устанавливать игры, но некоторые из них будут работать медленнее, а отключение без безопасного извлечения может повредить данные. Для диска, используемого только с Mac, лучше всего подходит APFS."
+    }
+  },
+  "ui.games_folder.move": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Переместить игры"
+    }
+  },
+  "ui.games_folder.use": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Использовать эту папку"
+    }
+  },
+  "ui.support.title": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Нравится %@?"
+    }
+  },
+  "ui.support.message": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "%@ — бесплатное приложение с открытым исходным кодом. Вот несколько способов поддержать нас."
+    }
+  },
+  "ui.support.star": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Поставить звезду на GitHub"
+    }
+  },
+  "ui.support.star_description": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Звезда поможет другим игрокам на Mac найти %@."
+    }
+  },
+  "ui.support.stars": {
+    "variations": {
+      "plural": {
+        "one": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld звезда"
+          }
+        },
+        "few": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld звезды"
+          }
+        },
+        "many": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld звёзд"
+          }
+        },
+        "other": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld звезды"
+          }
+        }
+      }
+    }
+  },
+  "ui.support.discord": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Присоединиться к сообществу Discord"
+    }
+  },
+  "ui.support.discord_description": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Получайте помощь, делитесь идеями и следите за новыми версиями."
+    }
+  },
+  "ui.support.share": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Поделиться с друзьями"
+    }
+  },
+  "ui.support.share_description": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Скопируйте ссылку на getobelisk.app и отправьте друзьям."
+    }
+  },
+  "ui.support.link_copied": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Ссылка скопирована"
+    }
+  },
+  "ui.support.members": {
+    "variations": {
+      "plural": {
+        "one": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld участник"
+          }
+        },
+        "few": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld участника"
+          }
+        },
+        "many": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld участников"
+          }
+        },
+        "other": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld участника"
+          }
+        }
+      }
+    }
+  },
+  "ui.support.open": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Поддержать нас"
+    }
+  }
+}
