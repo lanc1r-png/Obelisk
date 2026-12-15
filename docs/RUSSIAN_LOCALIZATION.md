@@ -64,3 +64,9 @@
 - Added `backend-steam-1.json` (65 keys) and `backend-steam-2.json` (60 keys).
 - Translated authentication, runtime, installation, CM protocol and content delivery messages. Checked format placeholders and overlap.
 - Total: 919/1099 keys (83.6%). Remaining Steam keys: 93; other keys: 87. Integration and runtime testing pending.
+
+### Translation coverage complete
+
+- Added `backend-steam-3.json` (93 keys) and `system-model.json` (87 keys).
+- Read back all 15 fragments: 1099/1099 unique keys; missing 0, duplicates 0, unknown 0.
+- Next: merge catalog, register Russian language, update validation and tests. Runtime and visual testing remain pending.
