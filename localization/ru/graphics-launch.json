@@ -1,0 +1,374 @@
+{
+  "ui.rosetta.title": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Требуется Rosetta"
+    }
+  },
+  "ui.rosetta.message": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Для запуска этой игры на Mac требуется Rosetta. macOS предложит установить её."
+    }
+  },
+  "ui.rosetta.install": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Установить"
+    }
+  },
+  "ui.rosetta.installing": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Ожидание macOS…"
+    }
+  },
+  "ui.rosetta.failed": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось установить Rosetta. Повторите попытку."
+    }
+  },
+  "ui.voile_update.title": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Доступна новая версия движка Voile"
+    }
+  },
+  "ui.voile_update.message": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Voile %@ можно установить перед запуском игры."
+    }
+  },
+  "ui.voile_update.required": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Для запуска этой игры требуется Voile %@."
+    }
+  },
+  "ui.voile_update.changes": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Изменения"
+    }
+  },
+  "ui.voile_update.release": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Voile %@"
+    }
+  },
+  "ui.voile_update.no_notes": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Описание изменений отсутствует."
+    }
+  },
+  "ui.voile_update.update": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Обновить"
+    }
+  },
+  "ui.voile_update.skip": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Пропустить"
+    }
+  },
+  "ui.launch_settings.title": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Настройки запуска"
+    }
+  },
+  "ui.launch_settings.loading": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Загрузка настроек запуска…"
+    }
+  },
+  "ui.launch_settings.engine": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Движок"
+    }
+  },
+  "ui.launch_settings.engine.rosetta": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Wine macOS"
+    }
+  },
+  "ui.launch_settings.engine.rosetta_detail": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Запускает игры Windows через Wine для macOS с использованием Rosetta."
+    }
+  },
+  "ui.launch_settings.engine.linux": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Wine Linux"
+    }
+  },
+  "ui.launch_settings.engine.linux_detail": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Запускает игры, античит которых поддерживает Linux, через Wine для Linux."
+    }
+  },
+  "ui.launch_settings.default": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "%@ (по умолчанию)"
+    }
+  },
+  "ui.launch_settings.cpu": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Процессор"
+    }
+  },
+  "ui.launch_settings.translator": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Трансляция x86"
+    }
+  },
+  "ui.launch_settings.translator.rosetta": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Rosetta 2"
+    }
+  },
+  "ui.launch_settings.translator.fex": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "FEX"
+    }
+  },
+  "ui.launch_settings.graphics": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Графика"
+    }
+  },
+  "ui.launch_settings.backend": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Графический бэкенд"
+    }
+  },
+  "ui.launch_settings.graphics.d3dmetal": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "D3DMetal"
+    }
+  },
+  "ui.launch_settings.graphics.d3dmetal_detail": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Поддерживает DirectX 11 и 12."
+    }
+  },
+  "ui.launch_settings.graphics.dxmt": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "DXMT"
+    }
+  },
+  "ui.launch_settings.graphics.dxmt_detail": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Поддерживает DirectX 10 и 11."
+    }
+  },
+  "ui.launch_settings.graphics.compatibility": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "OpenGL (совместимость)"
+    }
+  },
+  "ui.launch_settings.graphics.compatibility_detail": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Для игр с DirectX 10 и 11, которые иначе не запускаются. Работает медленнее через OpenGL и не поддерживает DirectX 12."
+    }
+  },
+  "ui.launch_settings.ray_tracing": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Разрешить трассировку лучей в играх"
+    }
+  },
+  "ui.launch_settings.ray_tracing_detail": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Игры с поддержкой трассировки лучей DirectX 12 могут включать её в собственных настройках. Отключите эту возможность, если игра вылетает или отображается некорректно."
+    }
+  },
+  "ui.launch_settings.metalfx_spatial": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Масштабирование MetalFX"
+    }
+  },
+  "ui.launch_settings.metalfx_spatial_detail": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "MetalFX увеличивает изображение игры в 2 раза. Установите в игре разрешение вдвое ниже разрешения экрана: FPS повысится, но чёткость немного снизится."
+    }
+  },
+  "ui.launch_settings.low_latency": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Низкая задержка ввода"
+    }
+  },
+  "ui.launch_settings.low_latency_detail": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Игра подготавливает только один кадр заранее, поэтому реакция на ввод отображается быстрее. Частота кадров может немного снизиться."
+    }
+  },
+  "ui.launch_settings.emulate_modes": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Классические разрешения"
+    }
+  },
+  "ui.launch_settings.emulate_modes_detail": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Предлагает старым играм разрешения вроде 800×600 или 1024×768, отсутствующие в списке дисплея. macOS масштабирует изображение в полноэкранном режиме. Лучше всего работает с DXMT."
+    }
+  },
+  "ui.launch_settings.scroll_percent": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Скорость прокрутки"
+    }
+  },
+  "ui.launch_settings.scroll_percent_detail": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Расстояние прокрутки в игре за один шаг колеса мыши или жест смахивания."
+    }
+  },
+  "ui.launch_settings.scroll_percent.normal": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Обычная"
+    }
+  },
+  "ui.launch_settings.render_percent": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Разрешение рендеринга"
+    }
+  },
+  "ui.launch_settings.render_percent_detail": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Меньше пикселей — выше FPS. macOS масштабирует изображение."
+    }
+  },
+  "ui.launch_settings.render_percent.native": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Нативное"
+    }
+  },
+  "ui.launch_settings.frame_cap": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Ограничение FPS"
+    }
+  },
+  "ui.launch_settings.frame_cap_detail": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Снижение частоты кадров экономит заряд и уменьшает нагрев Mac. Ограничение согласуется с частотой обновления дисплея."
+    }
+  },
+  "ui.launch_settings.frame_cap_detail_fitted": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Снижение частоты кадров экономит заряд и уменьшает нагрев Mac. На основном дисплее ограничение составляет %lld FPS."
+    }
+  },
+  "ui.launch_settings.frame_cap.off": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Выкл."
+    }
+  },
+  "ui.launch_settings.frame_cap.fps": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "%lld FPS"
+    }
+  },
+  "ui.launch_settings.frame_cap.display": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Частота обновления дисплея"
+    }
+  },
+  "ui.launch_settings.performance_hud": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Показывать оверлей производительности"
+    }
+  },
+  "ui.launch_settings.performance_hud_detail": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Оверлей Metal показывает частоту кадров и время каждого кадра поверх игры независимо от графического бэкенда."
+    }
+  },
+  "ui.launch_settings.game_mode": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Игровой режим"
+    }
+  },
+  "ui.launch_settings.game_mode_detail": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "macOS отдаёт игре приоритет над фоновыми задачами в полноэкранном режиме. Отключите эту функцию, если с ней игра работает медленнее."
+    }
+  },
+  "ui.launch_settings.next_launch": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Изменения вступят в силу при следующем запуске игры."
+    }
+  },
+  "ui.launch_settings.reset": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Восстановить настройки по умолчанию"
+    }
+  },
+  "ui.launch_settings.arguments": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Аргументы запуска"
+    }
+  },
+  "ui.launch_settings.arguments_placeholder": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "-windowed -skipintro"
+    }
+  },
+  "ui.launch_settings.arguments_detail": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Добавляются после собственных аргументов игры при каждом запуске. Аргументы с пробелами заключайте в двойные кавычки."
+    }
+  }
+}
