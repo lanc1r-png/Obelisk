@@ -1,0 +1,404 @@
+{
+  "model.account.alreadySignedIn": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "В этот аккаунт уже выполнен вход."
+    }
+  },
+  "model.brand.epic": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Epic"
+    }
+  },
+  "model.brand.steam": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Steam"
+    }
+  },
+  "model.epic.failure": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось войти в Epic Games. Повторите попытку."
+    }
+  },
+  "model.epic.invalidCode": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Время ожидания входа в Epic истекло. Попробуйте войти снова."
+    }
+  },
+  "model.epic.invalidResponse": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось прочитать ответ Epic Games. Повторите попытку позже."
+    }
+  },
+  "model.epic.network": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось подключиться к Epic Games. Проверьте подключение и повторите попытку."
+    }
+  },
+  "model.epic.receiptsNotSaved": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось сохранить сведения об установке игр Epic."
+    }
+  },
+  "model.epic.receiptsUnavailable": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось прочитать сведения о сохранённых установках игр Epic."
+    }
+  },
+  "model.epic.revocationUnconfirmed": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Epic не подтвердила завершение сеанса."
+    }
+  },
+  "model.epic.sessionNotSaved": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось сохранить сеанс Epic. Войдите снова при следующем запуске приложения."
+    }
+  },
+  "model.epic.unauthorized": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Срок действия сеанса Epic истёк. Войдите снова."
+    }
+  },
+  "model.epicWeb.connecting": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Вход в Epic Games…"
+    }
+  },
+  "model.epicWeb.host": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Epic Games"
+    }
+  },
+  "model.epicWeb.invalidResponse": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Epic Games не подтвердила вход. Повторите попытку."
+    }
+  },
+  "model.epicWeb.loading": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Загрузка страницы входа…"
+    }
+  },
+  "model.epicWeb.network": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось загрузить страницу входа Epic Games. Проверьте подключение и повторите попытку."
+    }
+  },
+  "model.epicWeb.title": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Вход в Epic Games"
+    }
+  },
+  "model.epicWeb.unsupportedPage": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Эту страницу нельзя открыть в окне входа. Повторите попытку с аккаунтом Epic Games."
+    }
+  },
+  "model.keychain.readFailed": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось прочитать сеанс %1$@ в Связке ключей macOS (%2$lld)."
+    }
+  },
+  "model.keychain.removeFailed": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось удалить сеанс %1$@ из Связки ключей macOS (%2$lld)."
+    }
+  },
+  "model.keychain.saveFailed": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось сохранить сеанс %1$@ в Связке ключей macOS (%2$lld)."
+    }
+  },
+  "model.steam.receiptsNotSaved": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Файлы загружены, но не удалось сохранить их расположение."
+    }
+  },
+  "model.steam.receiptsUnavailable": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось прочитать каталог загрузок Steam."
+    }
+  },
+  "model.steam.sessionMayRestore": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "%@ При следующем запуске приложения может быть предложено восстановить сохранённый сеанс."
+    }
+  },
+  "model.steam.sessionStillUsable": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "%@ Вы по-прежнему можете использовать этот сеанс."
+    }
+  },
+  "model.epic.recoveringSession": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Повторное подключение к запущенной игре Epic…"
+    }
+  },
+  "model.epic.otherGameRunning": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Сеанс игры Epic ещё активен. Дождитесь его завершения перед изменением установленных файлов."
+    }
+  },
+  "model.gogWeb.title": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Вход в GOG"
+    }
+  },
+  "model.gogWeb.host": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "GOG.com"
+    }
+  },
+  "model.gogWeb.loading": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Загрузка страницы входа…"
+    }
+  },
+  "model.gogWeb.connecting": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Вход в GOG…"
+    }
+  },
+  "model.gogWeb.invalidResponse": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "GOG не подтвердила вход. Повторите попытку."
+    }
+  },
+  "model.gogWeb.network": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось загрузить страницу входа GOG. Проверьте подключение и повторите попытку."
+    }
+  },
+  "model.gogWeb.unsupportedPage": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Эту страницу нельзя открыть в окне входа. Повторите попытку с аккаунтом GOG."
+    }
+  },
+  "model.xboxWeb.title": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Вход в Xbox"
+    }
+  },
+  "model.xboxWeb.host": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Microsoft"
+    }
+  },
+  "model.xboxWeb.loading": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Загрузка страницы входа…"
+    }
+  },
+  "model.xboxWeb.connecting": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Вход в Xbox…"
+    }
+  },
+  "model.xboxWeb.invalidResponse": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Microsoft не подтвердила вход. Повторите попытку."
+    }
+  },
+  "model.xboxWeb.network": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось загрузить страницу входа Microsoft. Проверьте подключение и повторите попытку."
+    }
+  },
+  "model.xboxWeb.unsupportedPage": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Эту страницу нельзя открыть в окне входа. Повторите попытку с аккаунтом Microsoft."
+    }
+  },
+  "model.brand.gog": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "GOG"
+    }
+  },
+  "model.brand.xbox": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Xbox"
+    }
+  },
+  "model.gog.sessionNotSaved": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось сохранить сеанс GOG. Войдите снова при следующем запуске приложения."
+    }
+  },
+  "model.gog.revocationUnconfirmed": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "GOG не подтвердила завершение сеанса."
+    }
+  },
+  "model.gog.recoveringSession": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Повторное подключение к запущенной игре GOG…"
+    }
+  },
+  "model.gog.otherGameRunning": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Сеанс игры GOG ещё активен. Дождитесь его завершения перед изменением установленных файлов."
+    }
+  },
+  "model.gog.network": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось подключиться к GOG. Проверьте подключение и повторите попытку."
+    }
+  },
+  "model.network.blocked": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "%@ Если подключение работает, возможно, Obelisk блокирует сетевой фильтр или брандмауэр, например LuLu или Little Snitch."
+    }
+  },
+  "model.gog.unauthorized": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Срок действия сеанса GOG истёк. Войдите снова."
+    }
+  },
+  "model.gog.invalidCode": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Время ожидания входа в GOG истекло. Попробуйте войти снова."
+    }
+  },
+  "model.gog.invalidResponse": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось прочитать ответ GOG. Повторите попытку позже."
+    }
+  },
+  "model.gog.failure": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось войти в GOG. Повторите попытку."
+    }
+  },
+  "model.gog.receiptsUnavailable": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось прочитать сведения о сохранённых установках игр GOG."
+    }
+  },
+  "model.gog.receiptsNotSaved": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось сохранить сведения об установке игр GOG."
+    }
+  },
+  "model.xbox.sessionNotSaved": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось сохранить сеанс Xbox. Войдите снова при следующем запуске приложения."
+    }
+  },
+  "model.xbox.revocationUnconfirmed": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Microsoft не подтвердила завершение сеанса."
+    }
+  },
+  "model.xbox.recoveringSession": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Повторное подключение к запущенной игре Xbox…"
+    }
+  },
+  "model.xbox.otherGameRunning": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Сеанс игры Xbox ещё активен. Дождитесь его завершения перед изменением установленных файлов."
+    }
+  },
+  "model.xbox.network": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось подключиться к Xbox. Проверьте подключение и повторите попытку."
+    }
+  },
+  "model.xbox.unauthorized": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Срок действия сеанса Xbox истёк. Войдите снова."
+    }
+  },
+  "model.xbox.invalidCode": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Microsoft отклонила попытку входа. Попробуйте войти снова."
+    }
+  },
+  "model.xbox.invalidResponse": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось прочитать ответ Xbox. Повторите попытку позже."
+    }
+  },
+  "model.xbox.failure": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось войти в Xbox. Повторите попытку."
+    }
+  },
+  "model.xbox.receiptsUnavailable": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось прочитать сведения о сохранённых установках игр Xbox."
+    }
+  },
+  "model.xbox.receiptsNotSaved": {
+    "stringUnit": {
+      "state": "translated",
+      "value": "Не удалось сохранить сведения об установке игр Xbox."
+    }
+  }
+}
